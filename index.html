@@ -1,0 +1,2767 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_e07fa2406056b966bde2791fac75ef78 {
+                    position: relative;
+                    width: 100.0vw;
+                    height: 100.0vh;
+
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>/*
+ * Glyphicons Halflings -- the icon font used by folium's default Awesome Markers
+ * (Icon(prefix="glyphicon")). Extracted from Bootstrap 3's glyphicon rules only.
+ *
+ * folium previously loaded netdna's bootstrap-glyphicons.css, which despite its
+ * name ships a full Bootstrap-3 base stylesheet (normalize reset + global `body`
+ * rules) that leaked onto the host page (GH-1820). This file provides just the
+ * @font-face and .glyphicon/.glyphicon-* rules needed for the markers, with no
+ * page-wide side effects. Font files are served from jsDelivr.
+ */
+@font-face{font-family:'Glyphicons Halflings';src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot');src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot?#iefix') format('embedded-opentype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.woff') format('woff'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.ttf') format('truetype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular') format('svg');}.glyphicon{position:relative;top:1px;display:inline-block;font-family:'Glyphicons Halflings';font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;}
+.glyphicon-asterisk:before{content:"\2a";}
+.glyphicon-plus:before{content:"\2b";}
+.glyphicon-euro:before{content:"\20ac";}
+.glyphicon-minus:before{content:"\2212";}
+.glyphicon-cloud:before{content:"\2601";}
+.glyphicon-envelope:before{content:"\2709";}
+.glyphicon-pencil:before{content:"\270f";}
+.glyphicon-glass:before{content:"\e001";}
+.glyphicon-music:before{content:"\e002";}
+.glyphicon-search:before{content:"\e003";}
+.glyphicon-heart:before{content:"\e005";}
+.glyphicon-star:before{content:"\e006";}
+.glyphicon-star-empty:before{content:"\e007";}
+.glyphicon-user:before{content:"\e008";}
+.glyphicon-film:before{content:"\e009";}
+.glyphicon-th-large:before{content:"\e010";}
+.glyphicon-th:before{content:"\e011";}
+.glyphicon-th-list:before{content:"\e012";}
+.glyphicon-ok:before{content:"\e013";}
+.glyphicon-remove:before{content:"\e014";}
+.glyphicon-zoom-in:before{content:"\e015";}
+.glyphicon-zoom-out:before{content:"\e016";}
+.glyphicon-off:before{content:"\e017";}
+.glyphicon-signal:before{content:"\e018";}
+.glyphicon-cog:before{content:"\e019";}
+.glyphicon-trash:before{content:"\e020";}
+.glyphicon-home:before{content:"\e021";}
+.glyphicon-file:before{content:"\e022";}
+.glyphicon-time:before{content:"\e023";}
+.glyphicon-road:before{content:"\e024";}
+.glyphicon-download-alt:before{content:"\e025";}
+.glyphicon-download:before{content:"\e026";}
+.glyphicon-upload:before{content:"\e027";}
+.glyphicon-inbox:before{content:"\e028";}
+.glyphicon-play-circle:before{content:"\e029";}
+.glyphicon-repeat:before{content:"\e030";}
+.glyphicon-refresh:before{content:"\e031";}
+.glyphicon-list-alt:before{content:"\e032";}
+.glyphicon-flag:before{content:"\e034";}
+.glyphicon-headphones:before{content:"\e035";}
+.glyphicon-volume-off:before{content:"\e036";}
+.glyphicon-volume-down:before{content:"\e037";}
+.glyphicon-volume-up:before{content:"\e038";}
+.glyphicon-qrcode:before{content:"\e039";}
+.glyphicon-barcode:before{content:"\e040";}
+.glyphicon-tag:before{content:"\e041";}
+.glyphicon-tags:before{content:"\e042";}
+.glyphicon-book:before{content:"\e043";}
+.glyphicon-print:before{content:"\e045";}
+.glyphicon-font:before{content:"\e047";}
+.glyphicon-bold:before{content:"\e048";}
+.glyphicon-italic:before{content:"\e049";}
+.glyphicon-text-height:before{content:"\e050";}
+.glyphicon-text-width:before{content:"\e051";}
+.glyphicon-align-left:before{content:"\e052";}
+.glyphicon-align-center:before{content:"\e053";}
+.glyphicon-align-right:before{content:"\e054";}
+.glyphicon-align-justify:before{content:"\e055";}
+.glyphicon-list:before{content:"\e056";}
+.glyphicon-indent-left:before{content:"\e057";}
+.glyphicon-indent-right:before{content:"\e058";}
+.glyphicon-facetime-video:before{content:"\e059";}
+.glyphicon-picture:before{content:"\e060";}
+.glyphicon-map-marker:before{content:"\e062";}
+.glyphicon-adjust:before{content:"\e063";}
+.glyphicon-tint:before{content:"\e064";}
+.glyphicon-edit:before{content:"\e065";}
+.glyphicon-share:before{content:"\e066";}
+.glyphicon-check:before{content:"\e067";}
+.glyphicon-move:before{content:"\e068";}
+.glyphicon-step-backward:before{content:"\e069";}
+.glyphicon-fast-backward:before{content:"\e070";}
+.glyphicon-backward:before{content:"\e071";}
+.glyphicon-play:before{content:"\e072";}
+.glyphicon-pause:before{content:"\e073";}
+.glyphicon-stop:before{content:"\e074";}
+.glyphicon-forward:before{content:"\e075";}
+.glyphicon-fast-forward:before{content:"\e076";}
+.glyphicon-step-forward:before{content:"\e077";}
+.glyphicon-eject:before{content:"\e078";}
+.glyphicon-chevron-left:before{content:"\e079";}
+.glyphicon-chevron-right:before{content:"\e080";}
+.glyphicon-plus-sign:before{content:"\e081";}
+.glyphicon-minus-sign:before{content:"\e082";}
+.glyphicon-remove-sign:before{content:"\e083";}
+.glyphicon-ok-sign:before{content:"\e084";}
+.glyphicon-question-sign:before{content:"\e085";}
+.glyphicon-info-sign:before{content:"\e086";}
+.glyphicon-screenshot:before{content:"\e087";}
+.glyphicon-remove-circle:before{content:"\e088";}
+.glyphicon-ok-circle:before{content:"\e089";}
+.glyphicon-ban-circle:before{content:"\e090";}
+.glyphicon-arrow-left:before{content:"\e091";}
+.glyphicon-arrow-right:before{content:"\e092";}
+.glyphicon-arrow-up:before{content:"\e093";}
+.glyphicon-arrow-down:before{content:"\e094";}
+.glyphicon-share-alt:before{content:"\e095";}
+.glyphicon-resize-full:before{content:"\e096";}
+.glyphicon-resize-small:before{content:"\e097";}
+.glyphicon-exclamation-sign:before{content:"\e101";}
+.glyphicon-gift:before{content:"\e102";}
+.glyphicon-leaf:before{content:"\e103";}
+.glyphicon-eye-open:before{content:"\e105";}
+.glyphicon-eye-close:before{content:"\e106";}
+.glyphicon-warning-sign:before{content:"\e107";}
+.glyphicon-plane:before{content:"\e108";}
+.glyphicon-random:before{content:"\e110";}
+.glyphicon-comment:before{content:"\e111";}
+.glyphicon-magnet:before{content:"\e112";}
+.glyphicon-chevron-up:before{content:"\e113";}
+.glyphicon-chevron-down:before{content:"\e114";}
+.glyphicon-retweet:before{content:"\e115";}
+.glyphicon-shopping-cart:before{content:"\e116";}
+.glyphicon-folder-close:before{content:"\e117";}
+.glyphicon-folder-open:before{content:"\e118";}
+.glyphicon-resize-vertical:before{content:"\e119";}
+.glyphicon-resize-horizontal:before{content:"\e120";}
+.glyphicon-hdd:before{content:"\e121";}
+.glyphicon-bullhorn:before{content:"\e122";}
+.glyphicon-certificate:before{content:"\e124";}
+.glyphicon-thumbs-up:before{content:"\e125";}
+.glyphicon-thumbs-down:before{content:"\e126";}
+.glyphicon-hand-right:before{content:"\e127";}
+.glyphicon-hand-left:before{content:"\e128";}
+.glyphicon-hand-up:before{content:"\e129";}
+.glyphicon-hand-down:before{content:"\e130";}
+.glyphicon-circle-arrow-right:before{content:"\e131";}
+.glyphicon-circle-arrow-left:before{content:"\e132";}
+.glyphicon-circle-arrow-up:before{content:"\e133";}
+.glyphicon-circle-arrow-down:before{content:"\e134";}
+.glyphicon-globe:before{content:"\e135";}
+.glyphicon-tasks:before{content:"\e137";}
+.glyphicon-filter:before{content:"\e138";}
+.glyphicon-fullscreen:before{content:"\e140";}
+.glyphicon-dashboard:before{content:"\e141";}
+.glyphicon-heart-empty:before{content:"\e143";}
+.glyphicon-link:before{content:"\e144";}
+.glyphicon-phone:before{content:"\e145";}
+.glyphicon-usd:before{content:"\e148";}
+.glyphicon-gbp:before{content:"\e149";}
+.glyphicon-sort:before{content:"\e150";}
+.glyphicon-sort-by-alphabet:before{content:"\e151";}
+.glyphicon-sort-by-alphabet-alt:before{content:"\e152";}
+.glyphicon-sort-by-order:before{content:"\e153";}
+.glyphicon-sort-by-order-alt:before{content:"\e154";}
+.glyphicon-sort-by-attributes:before{content:"\e155";}
+.glyphicon-sort-by-attributes-alt:before{content:"\e156";}
+.glyphicon-unchecked:before{content:"\e157";}
+.glyphicon-expand:before{content:"\e158";}
+.glyphicon-collapse-down:before{content:"\e159";}
+.glyphicon-collapse-up:before{content:"\e160";}
+.glyphicon-log-in:before{content:"\e161";}
+.glyphicon-flash:before{content:"\e162";}
+.glyphicon-log-out:before{content:"\e163";}
+.glyphicon-new-window:before{content:"\e164";}
+.glyphicon-record:before{content:"\e165";}
+.glyphicon-save:before{content:"\e166";}
+.glyphicon-open:before{content:"\e167";}
+.glyphicon-saved:before{content:"\e168";}
+.glyphicon-import:before{content:"\e169";}
+.glyphicon-export:before{content:"\e170";}
+.glyphicon-send:before{content:"\e171";}
+.glyphicon-floppy-disk:before{content:"\e172";}
+.glyphicon-floppy-saved:before{content:"\e173";}
+.glyphicon-floppy-remove:before{content:"\e174";}
+.glyphicon-floppy-save:before{content:"\e175";}
+.glyphicon-floppy-open:before{content:"\e176";}
+.glyphicon-credit-card:before{content:"\e177";}
+.glyphicon-transfer:before{content:"\e178";}
+.glyphicon-cutlery:before{content:"\e179";}
+.glyphicon-header:before{content:"\e180";}
+.glyphicon-compressed:before{content:"\e181";}
+.glyphicon-earphone:before{content:"\e182";}
+.glyphicon-phone-alt:before{content:"\e183";}
+.glyphicon-tower:before{content:"\e184";}
+.glyphicon-stats:before{content:"\e185";}
+.glyphicon-sd-video:before{content:"\e186";}
+.glyphicon-hd-video:before{content:"\e187";}
+.glyphicon-subtitles:before{content:"\e188";}
+.glyphicon-sound-stereo:before{content:"\e189";}
+.glyphicon-sound-dolby:before{content:"\e190";}
+.glyphicon-sound-5-1:before{content:"\e191";}
+.glyphicon-sound-6-1:before{content:"\e192";}
+.glyphicon-sound-7-1:before{content:"\e193";}
+.glyphicon-copyright-mark:before{content:"\e194";}
+.glyphicon-registration-mark:before{content:"\e195";}
+.glyphicon-cloud-download:before{content:"\e197";}
+.glyphicon-cloud-upload:before{content:"\e198";}
+.glyphicon-tree-conifer:before{content:"\e199";}
+.glyphicon-tree-deciduous:before{content:"\e200";}
+.glyphicon-briefcase:before{content:"\1f4bc";}
+.glyphicon-calendar:before{content:"\1f4c5";}
+.glyphicon-pushpin:before{content:"\1f4cc";}
+.glyphicon-paperclip:before{content:"\1f4ce";}
+.glyphicon-camera:before{content:"\1f4f7";}
+.glyphicon-lock:before{content:"\1f512";}
+.glyphicon-bell:before{content:"\1f514";}
+.glyphicon-bookmark:before{content:"\1f516";}
+.glyphicon-fire:before{content:"\1f525";}
+.glyphicon-wrench:before{content:"\1f527";}
+</style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_e07fa2406056b966bde2791fac75ef78" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_e07fa2406056b966bde2791fac75ef78 = L.map(
+                "map_e07fa2406056b966bde2791fac75ef78",
+                {
+                    center: [-18.5, -44.5],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_dba1c3d6af7ab173bfdd86a22a35fef5 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\u0027https://www.openstreetmap.org/copyright\u0027\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+  "referrerPolicy": "strict-origin-when-cross-origin",
+}
+
+            );
+        
+    
+            tile_layer_dba1c3d6af7ab173bfdd86a22a35fef5.addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var marker_b68853c5bc8edd7a99c59ca4a39baf7e = L.marker(
+                [-19.91338888888889, -43.93579722222222],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_4c1a7586068755057a57eeaa6032afb0 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e52.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_b68853c5bc8edd7a99c59ca4a39baf7e.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_b68853c5bc8edd7a99c59ca4a39baf7e.setIcon(div_icon_4c1a7586068755057a57eeaa6032afb0);
+            
+    
+            var circle_marker_2bb68437248a90a8f55cd20baa938236 = L.circleMarker(
+                [-19.91338888888889, -43.93579722222222],
+                {"bubblingMouseEvents": true, "color": "darkgoldenrod", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gold", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_8cd83003e9713fdd98ece9dadf87d5e6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e8d5e60d6ea566a504543d36775b6676 = $(`<div id="html_e8d5e60d6ea566a504543d36775b6676" style="width: 100.0%; height: 100.0%;">Estação Centro Av. do Contorno Índice: 52.0</div>`)[0];
+                popup_8cd83003e9713fdd98ece9dadf87d5e6.setContent(html_e8d5e60d6ea566a504543d36775b6676);
+            
+        
+
+        circle_marker_2bb68437248a90a8f55cd20baa938236.bindPopup(popup_8cd83003e9713fdd98ece9dadf87d5e6)
+        ;
+
+        
+    
+    
+            circle_marker_2bb68437248a90a8f55cd20baa938236.bindTooltip(
+                `<div>
+                     Estação Centro Av. do Contorno
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d764dd2329c91590717b51e9a02bac65 = L.marker(
+                [-19.858019444444444, -43.91845],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_f8362165531831561810048a4f71c48a = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e24.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_d764dd2329c91590717b51e9a02bac65.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_d764dd2329c91590717b51e9a02bac65.setIcon(div_icon_f8362165531831561810048a4f71c48a);
+            
+    
+            var circle_marker_e0badbf4c2217ff61cc55657f2c221eb = L.circleMarker(
+                [-19.858019444444444, -43.91845],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_363b0b0f8af0b0e4a131372ecf4f11a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_741e44d970b7d3be377ef3e04b948151 = $(`<div id="html_741e44d970b7d3be377ef3e04b948151" style="width: 100.0%; height: 100.0%;">Estação PUC Barreiro Índice: 24.0</div>`)[0];
+                popup_363b0b0f8af0b0e4a131372ecf4f11a4.setContent(html_741e44d970b7d3be377ef3e04b948151);
+            
+        
+
+        circle_marker_e0badbf4c2217ff61cc55657f2c221eb.bindPopup(popup_363b0b0f8af0b0e4a131372ecf4f11a4)
+        ;
+
+        
+    
+    
+            circle_marker_e0badbf4c2217ff61cc55657f2c221eb.bindTooltip(
+                `<div>
+                     Estação PUC Barreiro
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_7b4b6e4b5237edad9e15452320d0683b = L.marker(
+                [-19.97600277777778, -44.02509444444444],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_c055fa97bcbf6ec401b5f79853fa3364 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e28.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_7b4b6e4b5237edad9e15452320d0683b.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_7b4b6e4b5237edad9e15452320d0683b.setIcon(div_icon_c055fa97bcbf6ec401b5f79853fa3364);
+            
+    
+            var circle_marker_076f62c0c5fdc5e4cd2c2f33708a77ec = L.circleMarker(
+                [-19.97600277777778, -44.02509444444444],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_1ee19d428e0a495bac08a45889a2d0b8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_59be2b86a67d4544c7ec0853a19a2b57 = $(`<div id="html_59be2b86a67d4544c7ec0853a19a2b57" style="width: 100.0%; height: 100.0%;">Estação PUC São Gabriel Índice: 28.0</div>`)[0];
+                popup_1ee19d428e0a495bac08a45889a2d0b8.setContent(html_59be2b86a67d4544c7ec0853a19a2b57);
+            
+        
+
+        circle_marker_076f62c0c5fdc5e4cd2c2f33708a77ec.bindPopup(popup_1ee19d428e0a495bac08a45889a2d0b8)
+        ;
+
+        
+    
+    
+            circle_marker_076f62c0c5fdc5e4cd2c2f33708a77ec.bindTooltip(
+                `<div>
+                     Estação PUC São Gabriel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_123c0ec2d430c983f1cb2c3227308851 = L.marker(
+                [-19.94755, -44.16085],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_b71571c5f6be3044166e2be8ebf50637 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e41.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_123c0ec2d430c983f1cb2c3227308851.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_123c0ec2d430c983f1cb2c3227308851.setIcon(div_icon_b71571c5f6be3044166e2be8ebf50637);
+            
+    
+            var circle_marker_a789a740f95cebc9fd6145f643bf39de = L.circleMarker(
+                [-19.94755, -44.16085],
+                {"bubblingMouseEvents": true, "color": "darkgoldenrod", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gold", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_56145a8ddbd2943f38b04ba2e9efe17f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_370c5ed2afbebc99de40f8c53496515d = $(`<div id="html_370c5ed2afbebc99de40f8c53496515d" style="width: 100.0%; height: 100.0%;">Estação Alterosa Índice: 41.0</div>`)[0];
+                popup_56145a8ddbd2943f38b04ba2e9efe17f.setContent(html_370c5ed2afbebc99de40f8c53496515d);
+            
+        
+
+        circle_marker_a789a740f95cebc9fd6145f643bf39de.bindPopup(popup_56145a8ddbd2943f38b04ba2e9efe17f)
+        ;
+
+        
+    
+    
+            circle_marker_a789a740f95cebc9fd6145f643bf39de.bindTooltip(
+                `<div>
+                     Estação Alterosa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_e1272140426c158703e231df5b1b2442 = L.marker(
+                [-19.968883333333334, -44.20722222222222],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_c58e21d9017bf22911fca0ecc9126a76 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e17.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_e1272140426c158703e231df5b1b2442.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_e1272140426c158703e231df5b1b2442.setIcon(div_icon_c58e21d9017bf22911fca0ecc9126a76);
+            
+    
+            var circle_marker_57b2b45de1e8884a5170ad0774493a23 = L.circleMarker(
+                [-19.968883333333334, -44.20722222222222],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_744a0ddc37d5848b6dca5434fbb984f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2214747f6d24c1145af32a01ccfffd3e = $(`<div id="html_2214747f6d24c1145af32a01ccfffd3e" style="width: 100.0%; height: 100.0%;">Estação Centro Administrativo de Betim Índice: 17.0</div>`)[0];
+                popup_744a0ddc37d5848b6dca5434fbb984f5.setContent(html_2214747f6d24c1145af32a01ccfffd3e);
+            
+        
+
+        circle_marker_57b2b45de1e8884a5170ad0774493a23.bindPopup(popup_744a0ddc37d5848b6dca5434fbb984f5)
+        ;
+
+        
+    
+    
+            circle_marker_57b2b45de1e8884a5170ad0774493a23.bindTooltip(
+                `<div>
+                     Estação Centro Administrativo de Betim
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_3f452e736ff6bf7ee7429cb7ebd7af26 = L.marker(
+                [-19.994425, -44.111125],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_74b4defa99a630ddd4a9151419a44196 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e18.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_3f452e736ff6bf7ee7429cb7ebd7af26.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_3f452e736ff6bf7ee7429cb7ebd7af26.setIcon(div_icon_74b4defa99a630ddd4a9151419a44196);
+            
+    
+            var circle_marker_a0652b1b07bbe565cdd6f03cd6f4f752 = L.circleMarker(
+                [-19.994425, -44.111125],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_410e9a49bd1a1cf2332ee8b7b8f601b4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb3caef20ed71c820e6589cbb9d45fc3 = $(`<div id="html_eb3caef20ed71c820e6589cbb9d45fc3" style="width: 100.0%; height: 100.0%;">Estação Petrovale Índice: 18.0</div>`)[0];
+                popup_410e9a49bd1a1cf2332ee8b7b8f601b4.setContent(html_eb3caef20ed71c820e6589cbb9d45fc3);
+            
+        
+
+        circle_marker_a0652b1b07bbe565cdd6f03cd6f4f752.bindPopup(popup_410e9a49bd1a1cf2332ee8b7b8f601b4)
+        ;
+
+        
+    
+    
+            circle_marker_a0652b1b07bbe565cdd6f03cd6f4f752.bindTooltip(
+                `<div>
+                     Estação Petrovale
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_1a12c3219d003f0b49eff9721ce81a20 = L.marker(
+                [-20.147897222222223, -44.199894444444446],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_519f2f970fbabb79f44c2a752845419f = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003enan\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_1a12c3219d003f0b49eff9721ce81a20.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_1a12c3219d003f0b49eff9721ce81a20.setIcon(div_icon_519f2f970fbabb79f44c2a752845419f);
+            
+    
+            var circle_marker_ef26ac65bb36ebaf43289a59df385d0b = L.circleMarker(
+                [-20.147897222222223, -44.199894444444446],
+                {"bubblingMouseEvents": true, "color": "dimgrey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_af8a69bf2eba3b12549847ed9516149c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3922f8fb72cb8327f4c60dca266d75b5 = $(`<div id="html_3922f8fb72cb8327f4c60dca266d75b5" style="width: 100.0%; height: 100.0%;">Estação Centro E. M. Pr. Vicente Assunção Índice: nan</div>`)[0];
+                popup_af8a69bf2eba3b12549847ed9516149c.setContent(html_3922f8fb72cb8327f4c60dca266d75b5);
+            
+        
+
+        circle_marker_ef26ac65bb36ebaf43289a59df385d0b.bindPopup(popup_af8a69bf2eba3b12549847ed9516149c)
+        ;
+
+        
+    
+    
+            circle_marker_ef26ac65bb36ebaf43289a59df385d0b.bindTooltip(
+                `<div>
+                     Estação Centro E. M. Pr. Vicente Assunção
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_ac5d8e2a485748ab870c42f1facd5398 = L.marker(
+                [-20.135869444444445, -44.10894166666667],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_a07573afc597f42b8bed489221072278 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003enan\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_ac5d8e2a485748ab870c42f1facd5398.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_ac5d8e2a485748ab870c42f1facd5398.setIcon(div_icon_a07573afc597f42b8bed489221072278);
+            
+    
+            var circle_marker_e82bc1f017925e8471e31cbc5033125b = L.circleMarker(
+                [-20.135869444444445, -44.10894166666667],
+                {"bubblingMouseEvents": true, "color": "dimgrey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_603af086a7e4f9b831fcce74b2c63248 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_544dfdc0c749853822c71ac72999d985 = $(`<div id="html_544dfdc0c749853822c71ac72999d985" style="width: 100.0%; height: 100.0%;">Estação Comunidade do Feijão Índice: nan</div>`)[0];
+                popup_603af086a7e4f9b831fcce74b2c63248.setContent(html_544dfdc0c749853822c71ac72999d985);
+            
+        
+
+        circle_marker_e82bc1f017925e8471e31cbc5033125b.bindPopup(popup_603af086a7e4f9b831fcce74b2c63248)
+        ;
+
+        
+    
+    
+            circle_marker_e82bc1f017925e8471e31cbc5033125b.bindTooltip(
+                `<div>
+                     Estação Comunidade do Feijão
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_68281ef671738410b54c8e973df319d8 = L.marker(
+                [-20.143402777777776, -44.15997222222222],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_07552dcfb219f59af0ba2fe7dcd4a194 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003enan\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_68281ef671738410b54c8e973df319d8.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_68281ef671738410b54c8e973df319d8.setIcon(div_icon_07552dcfb219f59af0ba2fe7dcd4a194);
+            
+    
+            var circle_marker_1782b1a99a4c5603cb2b7a685b6c4a51 = L.circleMarker(
+                [-20.143402777777776, -44.15997222222222],
+                {"bubblingMouseEvents": true, "color": "dimgrey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_0250d6a7ea04edcf9b2e7b34c639403c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ffc2a36043f7cfb7b29aae1742e2fe2e = $(`<div id="html_ffc2a36043f7cfb7b29aae1742e2fe2e" style="width: 100.0%; height: 100.0%;">Estação Parque da Cachoeira Índice: nan</div>`)[0];
+                popup_0250d6a7ea04edcf9b2e7b34c639403c.setContent(html_ffc2a36043f7cfb7b29aae1742e2fe2e);
+            
+        
+
+        circle_marker_1782b1a99a4c5603cb2b7a685b6c4a51.bindPopup(popup_0250d6a7ea04edcf9b2e7b34c639403c)
+        ;
+
+        
+    
+    
+            circle_marker_1782b1a99a4c5603cb2b7a685b6c4a51.bindTooltip(
+                `<div>
+                     Estação Parque da Cachoeira
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_c4130857b30d8ef40bac218762ccfa48 = L.marker(
+                [-20.515166666666666, -43.861],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_44be9da7030366a9f0b4353f44977414 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e21.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_c4130857b30d8ef40bac218762ccfa48.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_c4130857b30d8ef40bac218762ccfa48.setIcon(div_icon_44be9da7030366a9f0b4353f44977414);
+            
+    
+            var circle_marker_3eeb2e6f798c5ab89d59bb92e06c4171 = L.circleMarker(
+                [-20.515166666666666, -43.861],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_f307a488b71bc02bd64e7c3c45b68791 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_efc5351c8c6ed0878c7479e5f4c003d1 = $(`<div id="html_efc5351c8c6ed0878c7479e5f4c003d1" style="width: 100.0%; height: 100.0%;">Estação Basílica Índice: 21.0</div>`)[0];
+                popup_f307a488b71bc02bd64e7c3c45b68791.setContent(html_efc5351c8c6ed0878c7479e5f4c003d1);
+            
+        
+
+        circle_marker_3eeb2e6f798c5ab89d59bb92e06c4171.bindPopup(popup_f307a488b71bc02bd64e7c3c45b68791)
+        ;
+
+        
+    
+    
+            circle_marker_3eeb2e6f798c5ab89d59bb92e06c4171.bindTooltip(
+                `<div>
+                     Estação Basílica
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_fba021e75b9d3dfe96a80ce47f981175 = L.marker(
+                [-20.521019444444445, -43.82953888888889],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_6255eb69a97a92c74fe4b2a420291240 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e9.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_fba021e75b9d3dfe96a80ce47f981175.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_fba021e75b9d3dfe96a80ce47f981175.setIcon(div_icon_6255eb69a97a92c74fe4b2a420291240);
+            
+    
+            var circle_marker_55c50f5965c2cdfe299c9c59bedcaa6f = L.circleMarker(
+                [-20.521019444444445, -43.82953888888889],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_34e588a54093668510ae85214482a4f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d1f00c043f421ee900a6ef3c159824b6 = $(`<div id="html_d1f00c043f421ee900a6ef3c159824b6" style="width: 100.0%; height: 100.0%;">Estação Jardim Profeta Índice: 9.0</div>`)[0];
+                popup_34e588a54093668510ae85214482a4f3.setContent(html_d1f00c043f421ee900a6ef3c159824b6);
+            
+        
+
+        circle_marker_55c50f5965c2cdfe299c9c59bedcaa6f.bindPopup(popup_34e588a54093668510ae85214482a4f3)
+        ;
+
+        
+    
+    
+            circle_marker_55c50f5965c2cdfe299c9c59bedcaa6f.bindTooltip(
+                `<div>
+                     Estação Jardim Profeta
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_dec465bc417d122c64d1a778c483796d = L.marker(
+                [-20.500422222222223, -43.855777777777774],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_3efe5906f9839fe945cedac7072913b2 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e21.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_dec465bc417d122c64d1a778c483796d.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_dec465bc417d122c64d1a778c483796d.setIcon(div_icon_3efe5906f9839fe945cedac7072913b2);
+            
+    
+            var circle_marker_421338ad7e5f224cf3ccec1167e95059 = L.circleMarker(
+                [-20.500422222222223, -43.855777777777774],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_60278151bcd9b6949739e36262b8b132 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1a5430f951ff2bd782f3fb2c8758c153 = $(`<div id="html_1a5430f951ff2bd782f3fb2c8758c153" style="width: 100.0%; height: 100.0%;">Estação Matriz Índice: 21.0</div>`)[0];
+                popup_60278151bcd9b6949739e36262b8b132.setContent(html_1a5430f951ff2bd782f3fb2c8758c153);
+            
+        
+
+        circle_marker_421338ad7e5f224cf3ccec1167e95059.bindPopup(popup_60278151bcd9b6949739e36262b8b132)
+        ;
+
+        
+    
+    
+            circle_marker_421338ad7e5f224cf3ccec1167e95059.bindTooltip(
+                `<div>
+                     Estação Matriz
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_3cb85a64974cb51e72daea3231675554 = L.marker(
+                [-20.48856111111111, -43.86151111111111],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_eaf8e72644b89b6f948a74dbd5bcffae = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e24.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_3cb85a64974cb51e72daea3231675554.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_3cb85a64974cb51e72daea3231675554.setIcon(div_icon_eaf8e72644b89b6f948a74dbd5bcffae);
+            
+    
+            var circle_marker_4031458cef1736c1874644668bab6368 = L.circleMarker(
+                [-20.48856111111111, -43.86151111111111],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_d472abca49de472e865acb954cb6d7f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7d7d9532f82e4604a7f1248fd26c458b = $(`<div id="html_7d7d9532f82e4604a7f1248fd26c458b" style="width: 100.0%; height: 100.0%;">Estação Novo Plataforma Índice: 24.0</div>`)[0];
+                popup_d472abca49de472e865acb954cb6d7f5.setContent(html_7d7d9532f82e4604a7f1248fd26c458b);
+            
+        
+
+        circle_marker_4031458cef1736c1874644668bab6368.bindPopup(popup_d472abca49de472e865acb954cb6d7f5)
+        ;
+
+        
+    
+    
+            circle_marker_4031458cef1736c1874644668bab6368.bindTooltip(
+                `<div>
+                     Estação Novo Plataforma
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_8c61ea0fbafa43da0120367f3529e245 = L.marker(
+                [-20.44708333333333, -43.84118888888889],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_2d2ad429622f8ad8f7d16b9abbe97eee = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e16.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_8c61ea0fbafa43da0120367f3529e245.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_8c61ea0fbafa43da0120367f3529e245.setIcon(div_icon_2d2ad429622f8ad8f7d16b9abbe97eee);
+            
+    
+            var circle_marker_95d147cf51d50206ce522305c7267a68 = L.circleMarker(
+                [-20.44708333333333, -43.84118888888889],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_996d433b74c887827f6ea5d0f62bbf43 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b3dfdca9b1a808f963f9f0798bb2fd76 = $(`<div id="html_b3dfdca9b1a808f963f9f0798bb2fd76" style="width: 100.0%; height: 100.0%;">Estação Pires Índice: 16.0</div>`)[0];
+                popup_996d433b74c887827f6ea5d0f62bbf43.setContent(html_b3dfdca9b1a808f963f9f0798bb2fd76);
+            
+        
+
+        circle_marker_95d147cf51d50206ce522305c7267a68.bindPopup(popup_996d433b74c887827f6ea5d0f62bbf43)
+        ;
+
+        
+    
+    
+            circle_marker_95d147cf51d50206ce522305c7267a68.bindTooltip(
+                `<div>
+                     Estação Pires
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_410dcfad8723629d057e9fefd3077b72 = L.marker(
+                [-19.530986111111112, -42.627827777777775],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_28604cca38eb6ae79fbb42705c8dc27c = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e32.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_410dcfad8723629d057e9fefd3077b72.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_410dcfad8723629d057e9fefd3077b72.setIcon(div_icon_28604cca38eb6ae79fbb42705c8dc27c);
+            
+    
+            var circle_marker_a3e6980cfe3b0c8d163fe861b313a564 = L.circleMarker(
+                [-19.530986111111112, -42.627827777777775],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_cfcef5541c0d8e3dbc7bda4f810532cb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a27b04784770c94a657aa96cf4aa4ab5 = $(`<div id="html_a27b04784770c94a657aa96cf4aa4ab5" style="width: 100.0%; height: 100.0%;">Estação SENAC Vale do Aço Índice: 32.0</div>`)[0];
+                popup_cfcef5541c0d8e3dbc7bda4f810532cb.setContent(html_a27b04784770c94a657aa96cf4aa4ab5);
+            
+        
+
+        circle_marker_a3e6980cfe3b0c8d163fe861b313a564.bindPopup(popup_cfcef5541c0d8e3dbc7bda4f810532cb)
+        ;
+
+        
+    
+    
+            circle_marker_a3e6980cfe3b0c8d163fe861b313a564.bindTooltip(
+                `<div>
+                     Estação SENAC Vale do Aço
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_87d0f4ca3d32cb9a331f591b97011e3a = L.marker(
+                [-19.98758611111111, -44.08631388888889],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_4aa31bf11c73af3c5bc14c0e713eb8ea = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e41.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_87d0f4ca3d32cb9a331f591b97011e3a.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_87d0f4ca3d32cb9a331f591b97011e3a.setIcon(div_icon_4aa31bf11c73af3c5bc14c0e713eb8ea);
+            
+    
+            var circle_marker_b4003188e77c892bc767729144b82d16 = L.circleMarker(
+                [-19.98758611111111, -44.08631388888889],
+                {"bubblingMouseEvents": true, "color": "darkgoldenrod", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gold", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_dac0a748430d03d000010f0dd34232cd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_808aaaa3fd0fd2c0de9f3954211e3b84 = $(`<div id="html_808aaaa3fd0fd2c0de9f3954211e3b84" style="width: 100.0%; height: 100.0%;">Estação Cascata Índice: 41.0</div>`)[0];
+                popup_dac0a748430d03d000010f0dd34232cd.setContent(html_808aaaa3fd0fd2c0de9f3954211e3b84);
+            
+        
+
+        circle_marker_b4003188e77c892bc767729144b82d16.bindPopup(popup_dac0a748430d03d000010f0dd34232cd)
+        ;
+
+        
+    
+    
+            circle_marker_b4003188e77c892bc767729144b82d16.bindTooltip(
+                `<div>
+                     Estação Cascata
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_863fb7775e1b2435ba4b4628afc9d000 = L.marker(
+                [-20.00396388888889, -44.059691666666666],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_02406c82f3b487359747e86065a4b682 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003enan\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_863fb7775e1b2435ba4b4628afc9d000.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_863fb7775e1b2435ba4b4628afc9d000.setIcon(div_icon_02406c82f3b487359747e86065a4b682);
+            
+    
+            var circle_marker_9c886f0f6ef39d18e3ec95e32e7df7b4 = L.circleMarker(
+                [-20.00396388888889, -44.059691666666666],
+                {"bubblingMouseEvents": true, "color": "dimgrey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_0c07da47d9d46dee6a6a1782052151e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5381c3e5a95500093e259a264b6506d = $(`<div id="html_a5381c3e5a95500093e259a264b6506d" style="width: 100.0%; height: 100.0%;">Estação Piratininga Índice: nan</div>`)[0];
+                popup_0c07da47d9d46dee6a6a1782052151e1.setContent(html_a5381c3e5a95500093e259a264b6506d);
+            
+        
+
+        circle_marker_9c886f0f6ef39d18e3ec95e32e7df7b4.bindPopup(popup_0c07da47d9d46dee6a6a1782052151e1)
+        ;
+
+        
+    
+    
+            circle_marker_9c886f0f6ef39d18e3ec95e32e7df7b4.bindTooltip(
+                `<div>
+                     Estação Piratininga
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_af3accfe5e508187ac30722c3ddcda62 = L.marker(
+                [-19.49861111111111, -42.54138888888889],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_b987e9c4840af1f120e8bcf86c892df8 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e11.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_af3accfe5e508187ac30722c3ddcda62.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_af3accfe5e508187ac30722c3ddcda62.setIcon(div_icon_b987e9c4840af1f120e8bcf86c892df8);
+            
+    
+            var circle_marker_ac474c2fc254eb4f9f27c94d60fb24af = L.circleMarker(
+                [-19.49861111111111, -42.54138888888889],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_32f10bff5d8f62b08493c032e2a6e29a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c8151e8d03d8327be58c474ee8f01c63 = $(`<div id="html_c8151e8d03d8327be58c474ee8f01c63" style="width: 100.0%; height: 100.0%;">Estação Bairro das Águas Índice: 11.0</div>`)[0];
+                popup_32f10bff5d8f62b08493c032e2a6e29a.setContent(html_c8151e8d03d8327be58c474ee8f01c63);
+            
+        
+
+        circle_marker_ac474c2fc254eb4f9f27c94d60fb24af.bindPopup(popup_32f10bff5d8f62b08493c032e2a6e29a)
+        ;
+
+        
+    
+    
+            circle_marker_ac474c2fc254eb4f9f27c94d60fb24af.bindTooltip(
+                `<div>
+                     Estação Bairro das Águas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_2944e6a8a4a44f9718bb22761c24b810 = L.marker(
+                [-19.51176388888889, -42.557094444444445],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_a81d8c320e879126d8b5d5e56f20ba16 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e22.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_2944e6a8a4a44f9718bb22761c24b810.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_2944e6a8a4a44f9718bb22761c24b810.setIcon(div_icon_a81d8c320e879126d8b5d5e56f20ba16);
+            
+    
+            var circle_marker_266c792226c955438150efe5a01bec90 = L.circleMarker(
+                [-19.51176388888889, -42.557094444444445],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_6857cbf0515c4cddf46ca4446e00cd6c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d7991a4e1cf6653a88a97bcfa8031c3 = $(`<div id="html_8d7991a4e1cf6653a88a97bcfa8031c3" style="width: 100.0%; height: 100.0%;">Estação Bom Retiro Índice: 22.0</div>`)[0];
+                popup_6857cbf0515c4cddf46ca4446e00cd6c.setContent(html_8d7991a4e1cf6653a88a97bcfa8031c3);
+            
+        
+
+        circle_marker_266c792226c955438150efe5a01bec90.bindPopup(popup_6857cbf0515c4cddf46ca4446e00cd6c)
+        ;
+
+        
+    
+    
+            circle_marker_266c792226c955438150efe5a01bec90.bindTooltip(
+                `<div>
+                     Estação Bom Retiro
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_aac109a62b45841552afa290f27d22d5 = L.marker(
+                [-19.491366666666668, -42.52873888888889],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_39b8530e74780ffa06e97b2568ae3df3 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e33.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_aac109a62b45841552afa290f27d22d5.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_aac109a62b45841552afa290f27d22d5.setIcon(div_icon_39b8530e74780ffa06e97b2568ae3df3);
+            
+    
+            var circle_marker_5afb81b834992827ea3fe0dbe6b243a6 = L.circleMarker(
+                [-19.491366666666668, -42.52873888888889],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_f0f3dfd0d075ea974aeba7f85fd9aee1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_72a73eac9b0ec1fa2a116ee3d4cd80f9 = $(`<div id="html_72a73eac9b0ec1fa2a116ee3d4cd80f9" style="width: 100.0%; height: 100.0%;">Estação Cariru Índice: 33.0</div>`)[0];
+                popup_f0f3dfd0d075ea974aeba7f85fd9aee1.setContent(html_72a73eac9b0ec1fa2a116ee3d4cd80f9);
+            
+        
+
+        circle_marker_5afb81b834992827ea3fe0dbe6b243a6.bindPopup(popup_f0f3dfd0d075ea974aeba7f85fd9aee1)
+        ;
+
+        
+    
+    
+            circle_marker_5afb81b834992827ea3fe0dbe6b243a6.bindTooltip(
+                `<div>
+                     Estação Cariru
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_f19fd4f4df9ad5eed06e44c432af0ec5 = L.marker(
+                [-19.46117222222222, -42.560205555555555],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_88ab6eb1d91022bbccae664c598e4067 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e27.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_f19fd4f4df9ad5eed06e44c432af0ec5.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_f19fd4f4df9ad5eed06e44c432af0ec5.setIcon(div_icon_88ab6eb1d91022bbccae664c598e4067);
+            
+    
+            var circle_marker_50dfa96cc2c53ffd3d34386ce2b15e44 = L.circleMarker(
+                [-19.46117222222222, -42.560205555555555],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_e00f666dd730254c50d6fc105e5080f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_975b7f3538eee79050a222ea8c09d9ca = $(`<div id="html_975b7f3538eee79050a222ea8c09d9ca" style="width: 100.0%; height: 100.0%;">Estação Cidade Nobre Índice: 27.0</div>`)[0];
+                popup_e00f666dd730254c50d6fc105e5080f5.setContent(html_975b7f3538eee79050a222ea8c09d9ca);
+            
+        
+
+        circle_marker_50dfa96cc2c53ffd3d34386ce2b15e44.bindPopup(popup_e00f666dd730254c50d6fc105e5080f5)
+        ;
+
+        
+    
+    
+            circle_marker_50dfa96cc2c53ffd3d34386ce2b15e44.bindTooltip(
+                `<div>
+                     Estação Cidade Nobre
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_086670b9ed797db70b7e318b88fb4b74 = L.marker(
+                [-19.467177777777778, -42.52503055555555],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_47c140440aedf73e9d974c8cd8773a53 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e25.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_086670b9ed797db70b7e318b88fb4b74.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_086670b9ed797db70b7e318b88fb4b74.setIcon(div_icon_47c140440aedf73e9d974c8cd8773a53);
+            
+    
+            var circle_marker_13e89acdde9881e1afa84ad13a7e3990 = L.circleMarker(
+                [-19.467177777777778, -42.52503055555555],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_c8e2c9a8d71a98f64323d12b704e25aa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f808dddae199371e5df7c5b8cb9f9042 = $(`<div id="html_f808dddae199371e5df7c5b8cb9f9042" style="width: 100.0%; height: 100.0%;">Estação Veneza Índice: 25.0</div>`)[0];
+                popup_c8e2c9a8d71a98f64323d12b704e25aa.setContent(html_f808dddae199371e5df7c5b8cb9f9042);
+            
+        
+
+        circle_marker_13e89acdde9881e1afa84ad13a7e3990.bindPopup(popup_c8e2c9a8d71a98f64323d12b704e25aa)
+        ;
+
+        
+    
+    
+            circle_marker_13e89acdde9881e1afa84ad13a7e3990.bindTooltip(
+                `<div>
+                     Estação Veneza
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_8a1cc8da7352d79d3ce6814dee58da30 = L.marker(
+                [-19.654166666666665, -43.23741111111111],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_cb31bd6108b72b5ad1190eb72b05552f = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e18.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_8a1cc8da7352d79d3ce6814dee58da30.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_8a1cc8da7352d79d3ce6814dee58da30.setIcon(div_icon_cb31bd6108b72b5ad1190eb72b05552f);
+            
+    
+            var circle_marker_6ec7da144c8a1e24da02e269e4a792dc = L.circleMarker(
+                [-19.654166666666665, -43.23741111111111],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_db55a1e19113b64232e97dd6a97cca1f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fbedf3d562dd6c83e458e2b0c093f96a = $(`<div id="html_fbedf3d562dd6c83e458e2b0c093f96a" style="width: 100.0%; height: 100.0%;">Estação Felix Índice: 18.0</div>`)[0];
+                popup_db55a1e19113b64232e97dd6a97cca1f.setContent(html_fbedf3d562dd6c83e458e2b0c093f96a);
+            
+        
+
+        circle_marker_6ec7da144c8a1e24da02e269e4a792dc.bindPopup(popup_db55a1e19113b64232e97dd6a97cca1f)
+        ;
+
+        
+    
+    
+            circle_marker_6ec7da144c8a1e24da02e269e4a792dc.bindTooltip(
+                `<div>
+                     Estação Felix
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_5c8fd8167a62b825cdcdc2aa7b8e14d1 = L.marker(
+                [-19.63596666666667, -43.23744722222222],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_b608a0920d2c973b193271cf9a8fce40 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e28.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_5c8fd8167a62b825cdcdc2aa7b8e14d1.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_5c8fd8167a62b825cdcdc2aa7b8e14d1.setIcon(div_icon_b608a0920d2c973b193271cf9a8fce40);
+            
+    
+            var circle_marker_b1f57fbfb3fdf6b93987e575aef862b6 = L.circleMarker(
+                [-19.63596666666667, -43.23744722222222],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_b0b7d9619721bf2941144d0d06ecda9d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e95750ecdc5bb07c9bf35c388791343 = $(`<div id="html_7e95750ecdc5bb07c9bf35c388791343" style="width: 100.0%; height: 100.0%;">Estação Major Lage Índice: 28.0</div>`)[0];
+                popup_b0b7d9619721bf2941144d0d06ecda9d.setContent(html_7e95750ecdc5bb07c9bf35c388791343);
+            
+        
+
+        circle_marker_b1f57fbfb3fdf6b93987e575aef862b6.bindPopup(popup_b0b7d9619721bf2941144d0d06ecda9d)
+        ;
+
+        
+    
+    
+            circle_marker_b1f57fbfb3fdf6b93987e575aef862b6.bindTooltip(
+                `<div>
+                     Estação Major Lage
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_af232132ea2f07e114b030bdee7b3747 = L.marker(
+                [-19.63447222222222, -43.22197222222222],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_f2fa155c3ce3be58a3506f803917fd37 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e23.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_af232132ea2f07e114b030bdee7b3747.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_af232132ea2f07e114b030bdee7b3747.setIcon(div_icon_f2fa155c3ce3be58a3506f803917fd37);
+            
+    
+            var circle_marker_88d30c829d271c81b1bc6adf9264db49 = L.circleMarker(
+                [-19.63447222222222, -43.22197222222222],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_bdcdb28dc120287bf0422e3b8991d157 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ef5eddbaedbca84337bf590d15702a0 = $(`<div id="html_9ef5eddbaedbca84337bf590d15702a0" style="width: 100.0%; height: 100.0%;">Estação Panorama Índice: 23.0</div>`)[0];
+                popup_bdcdb28dc120287bf0422e3b8991d157.setContent(html_9ef5eddbaedbca84337bf590d15702a0);
+            
+        
+
+        circle_marker_88d30c829d271c81b1bc6adf9264db49.bindPopup(popup_bdcdb28dc120287bf0422e3b8991d157)
+        ;
+
+        
+    
+    
+            circle_marker_88d30c829d271c81b1bc6adf9264db49.bindTooltip(
+                `<div>
+                     Estação Panorama
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_942513c5402d682ee217cb1e7c55b8ae = L.marker(
+                [-19.619444444444444, -43.23079166666667],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_1614a77608081b821855d21842dffb03 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e33.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_942513c5402d682ee217cb1e7c55b8ae.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_942513c5402d682ee217cb1e7c55b8ae.setIcon(div_icon_1614a77608081b821855d21842dffb03);
+            
+    
+            var circle_marker_c8a85e46e6892701f6d5a76f25fe6218 = L.circleMarker(
+                [-19.619444444444444, -43.23079166666667],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_5933385051a6332dcac69334ef6508cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1c7ccfdd9f5138a0d61375e5ff10b311 = $(`<div id="html_1c7ccfdd9f5138a0d61375e5ff10b311" style="width: 100.0%; height: 100.0%;">Estação Pará Índice: 33.0</div>`)[0];
+                popup_5933385051a6332dcac69334ef6508cf.setContent(html_1c7ccfdd9f5138a0d61375e5ff10b311);
+            
+        
+
+        circle_marker_c8a85e46e6892701f6d5a76f25fe6218.bindPopup(popup_5933385051a6332dcac69334ef6508cf)
+        ;
+
+        
+    
+    
+            circle_marker_c8a85e46e6892701f6d5a76f25fe6218.bindTooltip(
+                `<div>
+                     Estação Pará
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_8417f6007596f92c3ce31fbf506ec7ed = L.marker(
+                [-20.44185277777778, -43.82895833333333],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_7fbcf88b83a099557590330c776c58c2 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e10.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_8417f6007596f92c3ce31fbf506ec7ed.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_8417f6007596f92c3ce31fbf506ec7ed.setIcon(div_icon_7fbcf88b83a099557590330c776c58c2);
+            
+    
+            var circle_marker_eada12c927459ec892cc8048ac8fd7f2 = L.circleMarker(
+                [-20.44185277777778, -43.82895833333333],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_a72737ba3becc08162e9e82f16e4a64b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_02bb6519141eb81d05601e06af06144e = $(`<div id="html_02bb6519141eb81d05601e06af06144e" style="width: 100.0%; height: 100.0%;">Estação Motas Índice: 10.0</div>`)[0];
+                popup_a72737ba3becc08162e9e82f16e4a64b.setContent(html_02bb6519141eb81d05601e06af06144e);
+            
+        
+
+        circle_marker_eada12c927459ec892cc8048ac8fd7f2.bindPopup(popup_a72737ba3becc08162e9e82f16e4a64b)
+        ;
+
+        
+    
+    
+            circle_marker_eada12c927459ec892cc8048ac8fd7f2.bindTooltip(
+                `<div>
+                     Estação Motas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_f1c108f9bbdc0526c5c4c852d270d1b7 = L.marker(
+                [-17.215683333333335, -46.88665833333334],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_57a3a539c53d10b3287ac1d430967999 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e19.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_f1c108f9bbdc0526c5c4c852d270d1b7.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_f1c108f9bbdc0526c5c4c852d270d1b7.setIcon(div_icon_57a3a539c53d10b3287ac1d430967999);
+            
+    
+            var circle_marker_1b8b40ae00a75f55a1c472f74cf3dac1 = L.circleMarker(
+                [-17.215683333333335, -46.88665833333334],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_a8506a7126a70f68030a9f588bd1c78e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_90bdee528ee5d971d0e9684d7f8e14ee = $(`<div id="html_90bdee528ee5d971d0e9684d7f8e14ee" style="width: 100.0%; height: 100.0%;">Estação Clube do União Índice: 19.0</div>`)[0];
+                popup_a8506a7126a70f68030a9f588bd1c78e.setContent(html_90bdee528ee5d971d0e9684d7f8e14ee);
+            
+        
+
+        circle_marker_1b8b40ae00a75f55a1c472f74cf3dac1.bindPopup(popup_a8506a7126a70f68030a9f588bd1c78e)
+        ;
+
+        
+    
+    
+            circle_marker_1b8b40ae00a75f55a1c472f74cf3dac1.bindTooltip(
+                `<div>
+                     Estação Clube do União
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_a727f14e5c16134deeed44ec61372614 = L.marker(
+                [-17.205497222222224, -46.87427777777778],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_9201868ef8576dd9b09fc6f5eece9999 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e17.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_a727f14e5c16134deeed44ec61372614.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_a727f14e5c16134deeed44ec61372614.setIcon(div_icon_9201868ef8576dd9b09fc6f5eece9999);
+            
+    
+            var circle_marker_3b22f8a08ebf5b72edeb76c5721d7e5b = L.circleMarker(
+                [-17.205497222222224, -46.87427777777778],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_634f44641a09b9de92d26af83749d094 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_438c4772159321375e16351218309c7e = $(`<div id="html_438c4772159321375e16351218309c7e" style="width: 100.0%; height: 100.0%;">Estação Copasa Índice: 17.0</div>`)[0];
+                popup_634f44641a09b9de92d26af83749d094.setContent(html_438c4772159321375e16351218309c7e);
+            
+        
+
+        circle_marker_3b22f8a08ebf5b72edeb76c5721d7e5b.bindPopup(popup_634f44641a09b9de92d26af83749d094)
+        ;
+
+        
+    
+    
+            circle_marker_3b22f8a08ebf5b72edeb76c5721d7e5b.bindTooltip(
+                `<div>
+                     Estação Copasa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_0c3fef16ee977da6cabfaa2f54c3e4aa = L.marker(
+                [-17.150408333333335, -46.83291666666667],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_5784240442473a19d0b78eba6b15b2fc = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003enan\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_0c3fef16ee977da6cabfaa2f54c3e4aa.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_0c3fef16ee977da6cabfaa2f54c3e4aa.setIcon(div_icon_5784240442473a19d0b78eba6b15b2fc);
+            
+    
+            var circle_marker_357cd12dbcd0ba0a14dab84ad22f5f94 = L.circleMarker(
+                [-17.150408333333335, -46.83291666666667],
+                {"bubblingMouseEvents": true, "color": "dimgrey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_7dfeb1e81b1f8a7268bf05b421f7b063 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a375945a26c9608b510e94d8e7edea58 = $(`<div id="html_a375945a26c9608b510e94d8e7edea58" style="width: 100.0%; height: 100.0%;">Estação Lagoa Trindade Rodrigues Índice: nan</div>`)[0];
+                popup_7dfeb1e81b1f8a7268bf05b421f7b063.setContent(html_a375945a26c9608b510e94d8e7edea58);
+            
+        
+
+        circle_marker_357cd12dbcd0ba0a14dab84ad22f5f94.bindPopup(popup_7dfeb1e81b1f8a7268bf05b421f7b063)
+        ;
+
+        
+    
+    
+            circle_marker_357cd12dbcd0ba0a14dab84ad22f5f94.bindTooltip(
+                `<div>
+                     Estação Lagoa Trindade Rodrigues
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_22ee3fe928451ee04797032427c208e9 = L.marker(
+                [-17.19831111111111, -46.858938888888886],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_ab5b0bdc4a3b470dc0899ba6dd5e135d = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e20.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_22ee3fe928451ee04797032427c208e9.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_22ee3fe928451ee04797032427c208e9.setIcon(div_icon_ab5b0bdc4a3b470dc0899ba6dd5e135d);
+            
+    
+            var circle_marker_8de1f192c6afa7c56d2cd3124f56538c = L.circleMarker(
+                [-17.19831111111111, -46.858938888888886],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_e8be22620e917295259baaeef94f3603 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_df51604c46debffd7caf50db4cf42394 = $(`<div id="html_df51604c46debffd7caf50db4cf42394" style="width: 100.0%; height: 100.0%;">Estação São Domingos Índice: 20.0</div>`)[0];
+                popup_e8be22620e917295259baaeef94f3603.setContent(html_df51604c46debffd7caf50db4cf42394);
+            
+        
+
+        circle_marker_8de1f192c6afa7c56d2cd3124f56538c.bindPopup(popup_e8be22620e917295259baaeef94f3603)
+        ;
+
+        
+    
+    
+            circle_marker_8de1f192c6afa7c56d2cd3124f56538c.bindTooltip(
+                `<div>
+                     Estação São Domingos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_45a91abb174fd7c4a7584315ce3bbb9c = L.marker(
+                [-17.224541666666667, -46.87520277777778],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_1a236f2a2adefc2dfbe075b27efbde35 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e32.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_45a91abb174fd7c4a7584315ce3bbb9c.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_45a91abb174fd7c4a7584315ce3bbb9c.setIcon(div_icon_1a236f2a2adefc2dfbe075b27efbde35);
+            
+    
+            var circle_marker_5f2166430dc61f2a94d30d20b8bbccb1 = L.circleMarker(
+                [-17.224541666666667, -46.87520277777778],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_9569bab829d4666747b2c0be3bc3292c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dbcd578d42c4ba4c7a992c719b453e7a = $(`<div id="html_dbcd578d42c4ba4c7a992c719b453e7a" style="width: 100.0%; height: 100.0%;">Estação Sérgio Ulhoa Índice: 32.0</div>`)[0];
+                popup_9569bab829d4666747b2c0be3bc3292c.setContent(html_dbcd578d42c4ba4c7a992c719b453e7a);
+            
+        
+
+        circle_marker_5f2166430dc61f2a94d30d20b8bbccb1.bindPopup(popup_9569bab829d4666747b2c0be3bc3292c)
+        ;
+
+        
+    
+    
+            circle_marker_5f2166430dc61f2a94d30d20b8bbccb1.bindTooltip(
+                `<div>
+                     Estação Sérgio Ulhoa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_65d503140ea98d89cfdc7b4240d25b96 = L.marker(
+                [-17.330594444444444, -44.926852777777775],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_1c2cedb44d3d5f708ac9bd64ea4902cb = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e34.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_65d503140ea98d89cfdc7b4240d25b96.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_65d503140ea98d89cfdc7b4240d25b96.setIcon(div_icon_1c2cedb44d3d5f708ac9bd64ea4902cb);
+            
+    
+            var circle_marker_0eecd030c298e1cbda7a4b4a50967c12 = L.circleMarker(
+                [-17.330594444444444, -44.926852777777775],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_80ac812fb1cdc4a170af8181a25f52e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1fe5b8d2047855a9b70bab7caac2f127 = $(`<div id="html_1fe5b8d2047855a9b70bab7caac2f127" style="width: 100.0%; height: 100.0%;">Estação FUNAN Índice: 34.0</div>`)[0];
+                popup_80ac812fb1cdc4a170af8181a25f52e0.setContent(html_1fe5b8d2047855a9b70bab7caac2f127);
+            
+        
+
+        circle_marker_0eecd030c298e1cbda7a4b4a50967c12.bindPopup(popup_80ac812fb1cdc4a170af8181a25f52e0)
+        ;
+
+        
+    
+    
+            circle_marker_0eecd030c298e1cbda7a4b4a50967c12.bindTooltip(
+                `<div>
+                     Estação FUNAN
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_0c8036d0402ef252f89422f7aa62d9d1 = L.marker(
+                [-17.35302777777778, -44.94961111111111],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_9bcb974602bbde7820402426247d49b0 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e23.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_0c8036d0402ef252f89422f7aa62d9d1.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_0c8036d0402ef252f89422f7aa62d9d1.setIcon(div_icon_9bcb974602bbde7820402426247d49b0);
+            
+    
+            var circle_marker_3a004f2d1059f818421713dcc43f9521 = L.circleMarker(
+                [-17.35302777777778, -44.94961111111111],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_3f0b708dca9ae1d5c50db700f2416310 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7c3ffb2267e1baa034c2b7003322b37c = $(`<div id="html_7c3ffb2267e1baa034c2b7003322b37c" style="width: 100.0%; height: 100.0%;">Estação SAAE Índice: 23.0</div>`)[0];
+                popup_3f0b708dca9ae1d5c50db700f2416310.setContent(html_7c3ffb2267e1baa034c2b7003322b37c);
+            
+        
+
+        circle_marker_3a004f2d1059f818421713dcc43f9521.bindPopup(popup_3f0b708dca9ae1d5c50db700f2416310)
+        ;
+
+        
+    
+    
+            circle_marker_3a004f2d1059f818421713dcc43f9521.bindTooltip(
+                `<div>
+                     Estação SAAE
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_b1e48f1276cccf4f017f2e327cecfae6 = L.marker(
+                [-19.69700277777778, -43.93814722222222],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_e02adfdb9d8c1ecbfe96ace60dcb2149 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e20.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_b1e48f1276cccf4f017f2e327cecfae6.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_b1e48f1276cccf4f017f2e327cecfae6.setIcon(div_icon_e02adfdb9d8c1ecbfe96ace60dcb2149);
+            
+    
+            var circle_marker_40900c874429a344128784da7650c201 = L.circleMarker(
+                [-19.69700277777778, -43.93814722222222],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_8afc872b282a150f99d764087e2a6bf9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d270b0d1cf1067b548396122f33fe101 = $(`<div id="html_d270b0d1cf1067b548396122f33fe101" style="width: 100.0%; height: 100.0%;">Estação Célvia Índice: 20.0</div>`)[0];
+                popup_8afc872b282a150f99d764087e2a6bf9.setContent(html_d270b0d1cf1067b548396122f33fe101);
+            
+        
+
+        circle_marker_40900c874429a344128784da7650c201.bindPopup(popup_8afc872b282a150f99d764087e2a6bf9)
+        ;
+
+        
+    
+    
+            circle_marker_40900c874429a344128784da7650c201.bindTooltip(
+                `<div>
+                     Estação Célvia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_77b10604f428f2789b50e120bcf5cda3 = L.marker(
+                [-19.700169444444445, -43.96019722222222],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_258c34b644fd20c878136682f3a5432b = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e39.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_77b10604f428f2789b50e120bcf5cda3.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_77b10604f428f2789b50e120bcf5cda3.setIcon(div_icon_258c34b644fd20c878136682f3a5432b);
+            
+    
+            var circle_marker_82e4cece1d9f8577baa88611079ee9b0 = L.circleMarker(
+                [-19.700169444444445, -43.96019722222222],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_0ba9a0620ce0c684eb9904bcebe1f7d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4abd8d3d41ac7bc46094f3461257479c = $(`<div id="html_4abd8d3d41ac7bc46094f3461257479c" style="width: 100.0%; height: 100.0%;">Estação Centro Índice: 39.0</div>`)[0];
+                popup_0ba9a0620ce0c684eb9904bcebe1f7d4.setContent(html_4abd8d3d41ac7bc46094f3461257479c);
+            
+        
+
+        circle_marker_82e4cece1d9f8577baa88611079ee9b0.bindPopup(popup_0ba9a0620ce0c684eb9904bcebe1f7d4)
+        ;
+
+        
+    
+    
+            circle_marker_82e4cece1d9f8577baa88611079ee9b0.bindTooltip(
+                `<div>
+                     Estação Centro
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_b6e1240645281e1664911197bbc51af1 = L.marker(
+                [-19.713180555555557, -43.96409166666667],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_a668b7877a9b6630c4a6c6141e963119 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e30.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_b6e1240645281e1664911197bbc51af1.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_b6e1240645281e1664911197bbc51af1.setIcon(div_icon_a668b7877a9b6630c4a6c6141e963119);
+            
+    
+            var circle_marker_854d6e9e9683860b46038fafe605926c = L.circleMarker(
+                [-19.713180555555557, -43.96409166666667],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_90a40a67b7ca089e7391a49fc607fe9c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3ea49f18131aa395e5161d228db2e375 = $(`<div id="html_3ea49f18131aa395e5161d228db2e375" style="width: 100.0%; height: 100.0%;">Estação Filhinha Gama Índice: 30.0</div>`)[0];
+                popup_90a40a67b7ca089e7391a49fc607fe9c.setContent(html_3ea49f18131aa395e5161d228db2e375);
+            
+        
+
+        circle_marker_854d6e9e9683860b46038fafe605926c.bindPopup(popup_90a40a67b7ca089e7391a49fc607fe9c)
+        ;
+
+        
+    
+    
+            circle_marker_854d6e9e9683860b46038fafe605926c.bindTooltip(
+                `<div>
+                     Estação Filhinha Gama
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_5e36a18a9f5850f28776c6c37140cd65 = L.marker(
+                [-19.7125, -43.96886388888889],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_9d3c85ae7c2717af652d53de978a050d = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e23.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_5e36a18a9f5850f28776c6c37140cd65.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_5e36a18a9f5850f28776c6c37140cd65.setIcon(div_icon_9d3c85ae7c2717af652d53de978a050d);
+            
+    
+            var circle_marker_3e18c90aa4fc20b0ecf1ae704a849f09 = L.circleMarker(
+                [-19.7125, -43.96886388888889],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_409a7092147a6f55379170bf50e30b5e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4ee5e61f55a901a32fb11026abdd657 = $(`<div id="html_b4ee5e61f55a901a32fb11026abdd657" style="width: 100.0%; height: 100.0%;">Estação Jardim Encantado Índice: 23.0</div>`)[0];
+                popup_409a7092147a6f55379170bf50e30b5e.setContent(html_b4ee5e61f55a901a32fb11026abdd657);
+            
+        
+
+        circle_marker_3e18c90aa4fc20b0ecf1ae704a849f09.bindPopup(popup_409a7092147a6f55379170bf50e30b5e)
+        ;
+
+        
+    
+    
+            circle_marker_3e18c90aa4fc20b0ecf1ae704a849f09.bindTooltip(
+                `<div>
+                     Estação Jardim Encantado
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_f36438da3b8ab20bdeaa478ef28a4097 = L.marker(
+                [-19.546388888888888, -42.65638888888889],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_cbf4ffee6abcca9cbe572f0ac0aefc2c = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e39.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_f36438da3b8ab20bdeaa478ef28a4097.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_f36438da3b8ab20bdeaa478ef28a4097.setIcon(div_icon_cbf4ffee6abcca9cbe572f0ac0aefc2c);
+            
+    
+            var circle_marker_e09d2a6c379fc9bcadc9e566abd5a65f = L.circleMarker(
+                [-19.546388888888888, -42.65638888888889],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_41ae0f6a0942e7286d2eccd3d4822186 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a3aec4cc0e14f65a961726d96fede046 = $(`<div id="html_a3aec4cc0e14f65a961726d96fede046" style="width: 100.0%; height: 100.0%;">Estação Cecília Meireles Índice: 39.0</div>`)[0];
+                popup_41ae0f6a0942e7286d2eccd3d4822186.setContent(html_a3aec4cc0e14f65a961726d96fede046);
+            
+        
+
+        circle_marker_e09d2a6c379fc9bcadc9e566abd5a65f.bindPopup(popup_41ae0f6a0942e7286d2eccd3d4822186)
+        ;
+
+        
+    
+    
+            circle_marker_e09d2a6c379fc9bcadc9e566abd5a65f.bindTooltip(
+                `<div>
+                     Estação Cecília Meireles
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_99ce7917e8f01d2d046f1d616a41d812 = L.marker(
+                [-19.550102777777777, -42.64412222222222],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_2e7afd7bbf3a6d91f1e0e5616a309db6 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e38.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_99ce7917e8f01d2d046f1d616a41d812.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_99ce7917e8f01d2d046f1d616a41d812.setIcon(div_icon_2e7afd7bbf3a6d91f1e0e5616a309db6);
+            
+    
+            var circle_marker_cb8583b55aa727848ec913fd2b89d2aa = L.circleMarker(
+                [-19.550102777777777, -42.64412222222222],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_cbfa5a77898ff153db7b7e601d76caf9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_27138e889a8acf01c04c472fcda14e43 = $(`<div id="html_27138e889a8acf01c04c472fcda14e43" style="width: 100.0%; height: 100.0%;">Estação Hospital Vital Brasil Índice: 38.0</div>`)[0];
+                popup_cbfa5a77898ff153db7b7e601d76caf9.setContent(html_27138e889a8acf01c04c472fcda14e43);
+            
+        
+
+        circle_marker_cb8583b55aa727848ec913fd2b89d2aa.bindPopup(popup_cbfa5a77898ff153db7b7e601d76caf9)
+        ;
+
+        
+    
+    
+            circle_marker_cb8583b55aa727848ec913fd2b89d2aa.bindTooltip(
+                `<div>
+                     Estação Hospital Vital Brasil
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_a53c39ef1b8e3e38b49929d93975b112 = L.marker(
+                [-19.533438888888888, -42.666063888888885],
+                {
+}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+            var div_icon_5f95a30a56e8ce8e4a677fda12e15281 = L.divIcon({
+  "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e40.0\n        \u003c/div\u003e\n        ",
+  "iconSize": [40, 40],
+  "iconAnchor": [20, 5],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_a53c39ef1b8e3e38b49929d93975b112.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_a53c39ef1b8e3e38b49929d93975b112.setIcon(div_icon_5f95a30a56e8ce8e4a677fda12e15281);
+            
+    
+            var circle_marker_8bacd42059b62aac7f0d4f1a603913fd = L.circleMarker(
+                [-19.533438888888888, -42.666063888888885],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_e07fa2406056b966bde2791fac75ef78);
+        
+    
+        var popup_8ff6a48ed3d7bbd47c95058e27e47a1f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0cbfd3df21695198247c1a107cf88e7e = $(`<div id="html_0cbfd3df21695198247c1a107cf88e7e" style="width: 100.0%; height: 100.0%;">Estação Escola Sementinha Índice: 40.0</div>`)[0];
+                popup_8ff6a48ed3d7bbd47c95058e27e47a1f.setContent(html_0cbfd3df21695198247c1a107cf88e7e);
+            
+        
+
+        circle_marker_8bacd42059b62aac7f0d4f1a603913fd.bindPopup(popup_8ff6a48ed3d7bbd47c95058e27e47a1f)
+        ;
+
+        
+    
+    
+            circle_marker_8bacd42059b62aac7f0d4f1a603913fd.bindTooltip(
+                `<div>
+                     Estação Escola Sementinha
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
