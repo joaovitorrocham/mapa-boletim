@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_7d7349f634fde11db88688d73e7b065c {
+                #map_fd224e77eaf9477234d119ff4dfa7332 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -284,22 +284,63 @@
             Minas Gerais (visão geral)
         </option>
 
-        <option value="-19.9167,-43.9345,12">
+        <option value="-19.91338888888889,-43.93579722222222,12">
             Belo Horizonte
-        </option>
 
-        <option value="-19.467178,-42.525031,12">
+        </option>
+        <option value="-19.94755,-44.16085,12">
+            Betim
+
+        </option>
+        <option value="-20.147897222222223,-44.199894444444446,12">
+            Brumadinho
+
+        </option>
+        <option value="-20.515166666666666,-43.861,12">
+            Congonhas
+
+        </option>
+        <option value="-19.530986111111112,-42.627827777777775,12">
+            Coronel Fabriciano
+
+        </option>
+        <option value="-19.98758611111111,-44.08631388888889,12">
+            Ibirité
+
+        </option>
+        <option value="-19.49861111111111,-42.54138888888889,12">
             Ipatinga
-        </option>
 
-        <option value="-17.224542,-46.875203,12">
+        </option>
+        <option value="-19.654166666666665,-43.23741111111111,12">
+            Itabira
+
+        </option>
+        <option value="-20.44185277777778,-43.82895833333333,12">
+            Ouro Preto
+
+        </option>
+        <option value="-17.215683333333335,-46.88665833333334,12">
             Paracatu
+
+        </option>
+        <option value="-17.330594444444444,-44.926852777777775,12">
+            Pirapora
+
+        </option>
+        <option value="-19.69700277777778,-43.93814722222222,12">
+            SJDL
+
+        </option>
+        <option value="-19.546388888888888,-42.65638888888889,12">
+            Timóteo
+
         </option>
 
     </select>
 </div>
     
-            <div class="folium-map" id="map_7d7349f634fde11db88688d73e7b065c" ></div>
+            <div class="folium-map" id="map_fd224e77eaf9477234d119ff4dfa7332" ></div>
         
 </body>
 <script>
@@ -318,7 +359,7 @@
         var longitude = parseFloat(coordenadas[1]);
         var zoom = parseInt(coordenadas[2], 10);
 
-        map_7d7349f634fde11db88688d73e7b065c.flyTo(
+        map_fd224e77eaf9477234d119ff4dfa7332.flyTo(
             [latitude, longitude],
             zoom,
             {duration: 1.5}
@@ -327,8 +368,8 @@
     });
 })();
     
-            var map_7d7349f634fde11db88688d73e7b065c = L.map(
-                "map_7d7349f634fde11db88688d73e7b065c",
+            var map_fd224e77eaf9477234d119ff4dfa7332 = L.map(
+                "map_fd224e77eaf9477234d119ff4dfa7332",
                 {
                     center: [-18.5, -44.5],
                     crs: L.CRS.EPSG3857,
@@ -345,7 +386,7 @@
 
         
     
-            var tile_layer_cdde66c40dd272bfcf5326dcb07498bc = L.tileLayer(
+            var tile_layer_37da34d98759cb66f2fabdf380c78ec8 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -363,17 +404,17 @@
             );
         
     
-            tile_layer_cdde66c40dd272bfcf5326dcb07498bc.addTo(map_7d7349f634fde11db88688d73e7b065c);
+            tile_layer_37da34d98759cb66f2fabdf380c78ec8.addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var marker_6f8afae91178bb649163724b35fd92e8 = L.marker(
+            var marker_cb920b938919230cf02a6be8e2c58704 = L.marker(
                 [-19.91338888888889, -43.93579722222222],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_816b2c800df755e2a63fb30078b936de = L.divIcon({
+            var div_icon_9eb601beb95cf767d726931f63d58a32 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e52.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -382,7 +423,7 @@
         
     
                 {
-                    const element = marker_6f8afae91178bb649163724b35fd92e8.getElement();
+                    const element = marker_cb920b938919230cf02a6be8e2c58704.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -390,33 +431,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_6f8afae91178bb649163724b35fd92e8.setIcon(div_icon_816b2c800df755e2a63fb30078b936de);
+                marker_cb920b938919230cf02a6be8e2c58704.setIcon(div_icon_9eb601beb95cf767d726931f63d58a32);
             
     
-            var circle_marker_e709a282c88a4a33414e27fd081ffc2b = L.circleMarker(
+            var circle_marker_7bfaa1c52c97bfec5109cfcf0bd3054c = L.circleMarker(
                 [-19.91338888888889, -43.93579722222222],
                 {"bubblingMouseEvents": true, "color": "darkgoldenrod", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gold", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_434c7777b9a304dd8e0be1bd5e8f887e = L.popup({
+        var popup_c250a7639fef7d9bc791f1d918ca5bd9 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_4632b662c594d2845e8a81a4d79a8c6d = $(`<div id="html_4632b662c594d2845e8a81a4d79a8c6d" style="width: 100.0%; height: 100.0%;">Belo Horizonte Estação Centro Av. do Contorno Índice: 52.0 : Ozônio</div>`)[0];
-                popup_434c7777b9a304dd8e0be1bd5e8f887e.setContent(html_4632b662c594d2845e8a81a4d79a8c6d);
+                var html_228e135ec7405488bdb87566ece89b81 = $(`<div id="html_228e135ec7405488bdb87566ece89b81" style="width: 100.0%; height: 100.0%;">Belo Horizonte Estação Centro Av. do Contorno Índice: 52.0 : Ozônio</div>`)[0];
+                popup_c250a7639fef7d9bc791f1d918ca5bd9.setContent(html_228e135ec7405488bdb87566ece89b81);
             
         
 
-        circle_marker_e709a282c88a4a33414e27fd081ffc2b.bindPopup(popup_434c7777b9a304dd8e0be1bd5e8f887e)
+        circle_marker_7bfaa1c52c97bfec5109cfcf0bd3054c.bindPopup(popup_c250a7639fef7d9bc791f1d918ca5bd9)
         ;
 
         
     
     
-            circle_marker_e709a282c88a4a33414e27fd081ffc2b.bindTooltip(
+            circle_marker_7bfaa1c52c97bfec5109cfcf0bd3054c.bindTooltip(
                 `<div>
                      Estação Centro Av. do Contorno
                  </div>`,
@@ -426,14 +467,14 @@
             );
         
     
-            var marker_1fdea4bbfc524a7f4e331a948904d753 = L.marker(
+            var marker_007eccfc75324b7229a9e845174070bd = L.marker(
                 [-19.858019444444444, -43.91845],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_f21b74ed7539e849c3104fa729d2d58a = L.divIcon({
+            var div_icon_98d72c43f4e4042f75893d459d2f9916 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e24.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -442,7 +483,7 @@
         
     
                 {
-                    const element = marker_1fdea4bbfc524a7f4e331a948904d753.getElement();
+                    const element = marker_007eccfc75324b7229a9e845174070bd.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -450,33 +491,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_1fdea4bbfc524a7f4e331a948904d753.setIcon(div_icon_f21b74ed7539e849c3104fa729d2d58a);
+                marker_007eccfc75324b7229a9e845174070bd.setIcon(div_icon_98d72c43f4e4042f75893d459d2f9916);
             
     
-            var circle_marker_962f42fc80156104e2f96a3e91bcfa58 = L.circleMarker(
+            var circle_marker_65ca9d03877a457026ad5bfaaceb75d0 = L.circleMarker(
                 [-19.858019444444444, -43.91845],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_9423298530c8f3d2b85028dbb6958ae4 = L.popup({
+        var popup_a576679d99f3248005211db5ea5a3148 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_d4de09d478050fd946408d2aab1d9ba0 = $(`<div id="html_d4de09d478050fd946408d2aab1d9ba0" style="width: 100.0%; height: 100.0%;">Belo Horizonte Estação PUC Barreiro Índice: 24.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_9423298530c8f3d2b85028dbb6958ae4.setContent(html_d4de09d478050fd946408d2aab1d9ba0);
+                var html_c73d741901de014101330dfb029774ca = $(`<div id="html_c73d741901de014101330dfb029774ca" style="width: 100.0%; height: 100.0%;">Belo Horizonte Estação PUC Barreiro Índice: 24.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_a576679d99f3248005211db5ea5a3148.setContent(html_c73d741901de014101330dfb029774ca);
             
         
 
-        circle_marker_962f42fc80156104e2f96a3e91bcfa58.bindPopup(popup_9423298530c8f3d2b85028dbb6958ae4)
+        circle_marker_65ca9d03877a457026ad5bfaaceb75d0.bindPopup(popup_a576679d99f3248005211db5ea5a3148)
         ;
 
         
     
     
-            circle_marker_962f42fc80156104e2f96a3e91bcfa58.bindTooltip(
+            circle_marker_65ca9d03877a457026ad5bfaaceb75d0.bindTooltip(
                 `<div>
                      Estação PUC Barreiro
                  </div>`,
@@ -486,14 +527,14 @@
             );
         
     
-            var marker_3afefce15bfc547c9603f483a6195de0 = L.marker(
+            var marker_ccefc47304a2350d940ccee7f1452ff9 = L.marker(
                 [-19.97600277777778, -44.02509444444444],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_6a0df83fec97047b6e3a3e0b14a8d126 = L.divIcon({
+            var div_icon_109ae9d859907dcd46170d27489d59c5 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e28.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -502,7 +543,7 @@
         
     
                 {
-                    const element = marker_3afefce15bfc547c9603f483a6195de0.getElement();
+                    const element = marker_ccefc47304a2350d940ccee7f1452ff9.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -510,33 +551,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_3afefce15bfc547c9603f483a6195de0.setIcon(div_icon_6a0df83fec97047b6e3a3e0b14a8d126);
+                marker_ccefc47304a2350d940ccee7f1452ff9.setIcon(div_icon_109ae9d859907dcd46170d27489d59c5);
             
     
-            var circle_marker_3fa8c54af77d22b9f763634364116ce7 = L.circleMarker(
+            var circle_marker_3413c546167e18a1ff5f748362605d00 = L.circleMarker(
                 [-19.97600277777778, -44.02509444444444],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_47bf8c3f21ae88020d882ce61774a7c2 = L.popup({
+        var popup_331993feb401f833a8373c767011dc3e = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_3783d6bb28722eecc13d683ef7b6bd90 = $(`<div id="html_3783d6bb28722eecc13d683ef7b6bd90" style="width: 100.0%; height: 100.0%;">Belo Horizonte Estação PUC São Gabriel Índice: 28.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_47bf8c3f21ae88020d882ce61774a7c2.setContent(html_3783d6bb28722eecc13d683ef7b6bd90);
+                var html_090406e7c64358a4307ba770da12e89b = $(`<div id="html_090406e7c64358a4307ba770da12e89b" style="width: 100.0%; height: 100.0%;">Belo Horizonte Estação PUC São Gabriel Índice: 28.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_331993feb401f833a8373c767011dc3e.setContent(html_090406e7c64358a4307ba770da12e89b);
             
         
 
-        circle_marker_3fa8c54af77d22b9f763634364116ce7.bindPopup(popup_47bf8c3f21ae88020d882ce61774a7c2)
+        circle_marker_3413c546167e18a1ff5f748362605d00.bindPopup(popup_331993feb401f833a8373c767011dc3e)
         ;
 
         
     
     
-            circle_marker_3fa8c54af77d22b9f763634364116ce7.bindTooltip(
+            circle_marker_3413c546167e18a1ff5f748362605d00.bindTooltip(
                 `<div>
                      Estação PUC São Gabriel
                  </div>`,
@@ -546,14 +587,14 @@
             );
         
     
-            var marker_fd3438c01218d2c21e7065949d8a42d8 = L.marker(
+            var marker_eaab67ced70dd794c8ec88ee54641f37 = L.marker(
                 [-19.94755, -44.16085],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_dea89e24a713b7c7f24c713f8b53b246 = L.divIcon({
+            var div_icon_f8cfbf275ec09cb15e3ce52ae8982462 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e41.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -562,7 +603,7 @@
         
     
                 {
-                    const element = marker_fd3438c01218d2c21e7065949d8a42d8.getElement();
+                    const element = marker_eaab67ced70dd794c8ec88ee54641f37.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -570,33 +611,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_fd3438c01218d2c21e7065949d8a42d8.setIcon(div_icon_dea89e24a713b7c7f24c713f8b53b246);
+                marker_eaab67ced70dd794c8ec88ee54641f37.setIcon(div_icon_f8cfbf275ec09cb15e3ce52ae8982462);
             
     
-            var circle_marker_fa10ca7f9c0e5810f908483b44eea856 = L.circleMarker(
+            var circle_marker_fb7df032bcd259d6adf3e14bb22b32f5 = L.circleMarker(
                 [-19.94755, -44.16085],
                 {"bubblingMouseEvents": true, "color": "darkgoldenrod", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gold", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_26d0ae4e2edafb5066019e2809022eaf = L.popup({
+        var popup_a56b572867c335b8c7296c20fe1ac986 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_dbc83f3d3c1d41c24091a29850f7e672 = $(`<div id="html_dbc83f3d3c1d41c24091a29850f7e672" style="width: 100.0%; height: 100.0%;">Betim Estação Alterosa Índice: 41.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_26d0ae4e2edafb5066019e2809022eaf.setContent(html_dbc83f3d3c1d41c24091a29850f7e672);
+                var html_a7da1201c7df354881f36df5518c40e0 = $(`<div id="html_a7da1201c7df354881f36df5518c40e0" style="width: 100.0%; height: 100.0%;">Betim Estação Alterosa Índice: 41.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_a56b572867c335b8c7296c20fe1ac986.setContent(html_a7da1201c7df354881f36df5518c40e0);
             
         
 
-        circle_marker_fa10ca7f9c0e5810f908483b44eea856.bindPopup(popup_26d0ae4e2edafb5066019e2809022eaf)
+        circle_marker_fb7df032bcd259d6adf3e14bb22b32f5.bindPopup(popup_a56b572867c335b8c7296c20fe1ac986)
         ;
 
         
     
     
-            circle_marker_fa10ca7f9c0e5810f908483b44eea856.bindTooltip(
+            circle_marker_fb7df032bcd259d6adf3e14bb22b32f5.bindTooltip(
                 `<div>
                      Estação Alterosa
                  </div>`,
@@ -606,14 +647,14 @@
             );
         
     
-            var marker_13031acc2425ff2b0ce7042f24fbf18b = L.marker(
+            var marker_5e2852d7de6ce5ae6fa122f7fa06f5dc = L.marker(
                 [-19.968883333333334, -44.20722222222222],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_bc63c68cf15817e456449145c53c1f1a = L.divIcon({
+            var div_icon_d60233976c995d7b5fda6b35312308c8 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e17.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -622,7 +663,7 @@
         
     
                 {
-                    const element = marker_13031acc2425ff2b0ce7042f24fbf18b.getElement();
+                    const element = marker_5e2852d7de6ce5ae6fa122f7fa06f5dc.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -630,33 +671,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_13031acc2425ff2b0ce7042f24fbf18b.setIcon(div_icon_bc63c68cf15817e456449145c53c1f1a);
+                marker_5e2852d7de6ce5ae6fa122f7fa06f5dc.setIcon(div_icon_d60233976c995d7b5fda6b35312308c8);
             
     
-            var circle_marker_f7ffb7935fcf00a4fe2187cb3ee041c1 = L.circleMarker(
+            var circle_marker_788fff471bde763a0bb6846f2e782b37 = L.circleMarker(
                 [-19.968883333333334, -44.20722222222222],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_95ef0befc10a9d888d6f502dc77d6907 = L.popup({
+        var popup_041e5d41b13fdc94b97801b31ff5801b = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_dbd75f42e9c8309266f0798c29f4a085 = $(`<div id="html_dbd75f42e9c8309266f0798c29f4a085" style="width: 100.0%; height: 100.0%;">Betim Estação Centro Administrativo de Betim Índice: 17.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_95ef0befc10a9d888d6f502dc77d6907.setContent(html_dbd75f42e9c8309266f0798c29f4a085);
+                var html_803c307787fd034c308a9698250e3094 = $(`<div id="html_803c307787fd034c308a9698250e3094" style="width: 100.0%; height: 100.0%;">Betim Estação Centro Administrativo de Betim Índice: 17.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_041e5d41b13fdc94b97801b31ff5801b.setContent(html_803c307787fd034c308a9698250e3094);
             
         
 
-        circle_marker_f7ffb7935fcf00a4fe2187cb3ee041c1.bindPopup(popup_95ef0befc10a9d888d6f502dc77d6907)
+        circle_marker_788fff471bde763a0bb6846f2e782b37.bindPopup(popup_041e5d41b13fdc94b97801b31ff5801b)
         ;
 
         
     
     
-            circle_marker_f7ffb7935fcf00a4fe2187cb3ee041c1.bindTooltip(
+            circle_marker_788fff471bde763a0bb6846f2e782b37.bindTooltip(
                 `<div>
                      Estação Centro Administrativo de Betim
                  </div>`,
@@ -666,14 +707,14 @@
             );
         
     
-            var marker_506ac34bacca8ffe7641a2671c13222c = L.marker(
+            var marker_5b8710607907c1e5635372409a50c831 = L.marker(
                 [-19.994425, -44.111125],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_a564e73af8e93847f8efb7e58266a153 = L.divIcon({
+            var div_icon_0c1b6c8728b955db099f3c4831da091b = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e18.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -682,7 +723,7 @@
         
     
                 {
-                    const element = marker_506ac34bacca8ffe7641a2671c13222c.getElement();
+                    const element = marker_5b8710607907c1e5635372409a50c831.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -690,33 +731,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_506ac34bacca8ffe7641a2671c13222c.setIcon(div_icon_a564e73af8e93847f8efb7e58266a153);
+                marker_5b8710607907c1e5635372409a50c831.setIcon(div_icon_0c1b6c8728b955db099f3c4831da091b);
             
     
-            var circle_marker_a7d8220ea28f97959bac762295a99250 = L.circleMarker(
+            var circle_marker_c48b134f8a922c446801bf27978de02c = L.circleMarker(
                 [-19.994425, -44.111125],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_403961b3560c50df28d2047c9ccec7d6 = L.popup({
+        var popup_3983169c8301e598adda9c210abe2271 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_5953b25ec999c9fee0236a7d0c0cd0eb = $(`<div id="html_5953b25ec999c9fee0236a7d0c0cd0eb" style="width: 100.0%; height: 100.0%;">Betim Estação Petrovale Índice: 18.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_403961b3560c50df28d2047c9ccec7d6.setContent(html_5953b25ec999c9fee0236a7d0c0cd0eb);
+                var html_47e591e3a1830060e0c1d70e5e6bba34 = $(`<div id="html_47e591e3a1830060e0c1d70e5e6bba34" style="width: 100.0%; height: 100.0%;">Betim Estação Petrovale Índice: 18.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_3983169c8301e598adda9c210abe2271.setContent(html_47e591e3a1830060e0c1d70e5e6bba34);
             
         
 
-        circle_marker_a7d8220ea28f97959bac762295a99250.bindPopup(popup_403961b3560c50df28d2047c9ccec7d6)
+        circle_marker_c48b134f8a922c446801bf27978de02c.bindPopup(popup_3983169c8301e598adda9c210abe2271)
         ;
 
         
     
     
-            circle_marker_a7d8220ea28f97959bac762295a99250.bindTooltip(
+            circle_marker_c48b134f8a922c446801bf27978de02c.bindTooltip(
                 `<div>
                      Estação Petrovale
                  </div>`,
@@ -726,14 +767,14 @@
             );
         
     
-            var marker_ea2d5a785be9b62bdf43e2718eaf5d40 = L.marker(
+            var marker_35d653a068132326e0356e685687db12 = L.marker(
                 [-20.147897222222223, -44.199894444444446],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_144f491c0b7e0247fad63265a64382cb = L.divIcon({
+            var div_icon_61d0993ba8077d492d4ca05b25bc1d8b = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003enan\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -742,7 +783,7 @@
         
     
                 {
-                    const element = marker_ea2d5a785be9b62bdf43e2718eaf5d40.getElement();
+                    const element = marker_35d653a068132326e0356e685687db12.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -750,33 +791,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_ea2d5a785be9b62bdf43e2718eaf5d40.setIcon(div_icon_144f491c0b7e0247fad63265a64382cb);
+                marker_35d653a068132326e0356e685687db12.setIcon(div_icon_61d0993ba8077d492d4ca05b25bc1d8b);
             
     
-            var circle_marker_cab88bc761578cf0d41185c75f2fd60f = L.circleMarker(
+            var circle_marker_3e5d02ef088fa1591aba6eefc18b2ac8 = L.circleMarker(
                 [-20.147897222222223, -44.199894444444446],
                 {"bubblingMouseEvents": true, "color": "dimgrey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_8483e20e9a1659c2242d779fc1742d5f = L.popup({
+        var popup_bc88125f112bb93b0349069f8f2dee33 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_81d32b8d0203b05c332ac804a714e87c = $(`<div id="html_81d32b8d0203b05c332ac804a714e87c" style="width: 100.0%; height: 100.0%;">Brumadinho Estação Centro E. M. Pr. Vicente Assunção Índice: nan : nan</div>`)[0];
-                popup_8483e20e9a1659c2242d779fc1742d5f.setContent(html_81d32b8d0203b05c332ac804a714e87c);
+                var html_b7176017244e8f07a179d2ed63c59138 = $(`<div id="html_b7176017244e8f07a179d2ed63c59138" style="width: 100.0%; height: 100.0%;">Brumadinho Estação Centro E. M. Pr. Vicente Assunção Índice: nan : nan</div>`)[0];
+                popup_bc88125f112bb93b0349069f8f2dee33.setContent(html_b7176017244e8f07a179d2ed63c59138);
             
         
 
-        circle_marker_cab88bc761578cf0d41185c75f2fd60f.bindPopup(popup_8483e20e9a1659c2242d779fc1742d5f)
+        circle_marker_3e5d02ef088fa1591aba6eefc18b2ac8.bindPopup(popup_bc88125f112bb93b0349069f8f2dee33)
         ;
 
         
     
     
-            circle_marker_cab88bc761578cf0d41185c75f2fd60f.bindTooltip(
+            circle_marker_3e5d02ef088fa1591aba6eefc18b2ac8.bindTooltip(
                 `<div>
                      Estação Centro E. M. Pr. Vicente Assunção
                  </div>`,
@@ -786,14 +827,14 @@
             );
         
     
-            var marker_1cc84aefb8a34f6eb63f88b2efdd7d14 = L.marker(
+            var marker_d999b5e33c516fce77b829eb47d98dee = L.marker(
                 [-20.135869444444445, -44.10894166666667],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_ce7aefe4e89a0c500d15e274d355fbfa = L.divIcon({
+            var div_icon_84458270e0231333f9f9157479f4a4d4 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003enan\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -802,7 +843,7 @@
         
     
                 {
-                    const element = marker_1cc84aefb8a34f6eb63f88b2efdd7d14.getElement();
+                    const element = marker_d999b5e33c516fce77b829eb47d98dee.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -810,33 +851,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_1cc84aefb8a34f6eb63f88b2efdd7d14.setIcon(div_icon_ce7aefe4e89a0c500d15e274d355fbfa);
+                marker_d999b5e33c516fce77b829eb47d98dee.setIcon(div_icon_84458270e0231333f9f9157479f4a4d4);
             
     
-            var circle_marker_0f6dcda4b29a8e1deeafe0e0da0240bb = L.circleMarker(
+            var circle_marker_d48c8d7482de96d12656ff06b87f81e1 = L.circleMarker(
                 [-20.135869444444445, -44.10894166666667],
                 {"bubblingMouseEvents": true, "color": "dimgrey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_bb1ef15a4ff09a354778985a0ece608c = L.popup({
+        var popup_c2d4fad4f2f95c4d19dae9cc37ac883e = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_7e7578a0f287594903be311f68007e3b = $(`<div id="html_7e7578a0f287594903be311f68007e3b" style="width: 100.0%; height: 100.0%;">Brumadinho Estação Comunidade do Feijão Índice: nan : nan</div>`)[0];
-                popup_bb1ef15a4ff09a354778985a0ece608c.setContent(html_7e7578a0f287594903be311f68007e3b);
+                var html_2717742d5ef27888bf0fe60420b23e3f = $(`<div id="html_2717742d5ef27888bf0fe60420b23e3f" style="width: 100.0%; height: 100.0%;">Brumadinho Estação Comunidade do Feijão Índice: nan : nan</div>`)[0];
+                popup_c2d4fad4f2f95c4d19dae9cc37ac883e.setContent(html_2717742d5ef27888bf0fe60420b23e3f);
             
         
 
-        circle_marker_0f6dcda4b29a8e1deeafe0e0da0240bb.bindPopup(popup_bb1ef15a4ff09a354778985a0ece608c)
+        circle_marker_d48c8d7482de96d12656ff06b87f81e1.bindPopup(popup_c2d4fad4f2f95c4d19dae9cc37ac883e)
         ;
 
         
     
     
-            circle_marker_0f6dcda4b29a8e1deeafe0e0da0240bb.bindTooltip(
+            circle_marker_d48c8d7482de96d12656ff06b87f81e1.bindTooltip(
                 `<div>
                      Estação Comunidade do Feijão
                  </div>`,
@@ -846,14 +887,14 @@
             );
         
     
-            var marker_6ce9252527dae12398b0acd78006c05e = L.marker(
+            var marker_df687b7be87acd4cdf918f84ab21a1f8 = L.marker(
                 [-20.143402777777776, -44.15997222222222],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_4f0097f5bfdd30bab9d409f2aa410125 = L.divIcon({
+            var div_icon_0d1d6c80e53d444781f8602a7306d011 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003enan\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -862,7 +903,7 @@
         
     
                 {
-                    const element = marker_6ce9252527dae12398b0acd78006c05e.getElement();
+                    const element = marker_df687b7be87acd4cdf918f84ab21a1f8.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -870,33 +911,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_6ce9252527dae12398b0acd78006c05e.setIcon(div_icon_4f0097f5bfdd30bab9d409f2aa410125);
+                marker_df687b7be87acd4cdf918f84ab21a1f8.setIcon(div_icon_0d1d6c80e53d444781f8602a7306d011);
             
     
-            var circle_marker_b8a5e756d69746f0626e3e949a6280b3 = L.circleMarker(
+            var circle_marker_4b26eb607a3341962b211f62ed3d32d9 = L.circleMarker(
                 [-20.143402777777776, -44.15997222222222],
                 {"bubblingMouseEvents": true, "color": "dimgrey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_60d5c1b2a15484768b4265904eae3b7d = L.popup({
+        var popup_7c592ae0d8370ac3cdf23fe249b56742 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_3ab4053c6902dd8afa8849c72b395f69 = $(`<div id="html_3ab4053c6902dd8afa8849c72b395f69" style="width: 100.0%; height: 100.0%;">Brumadinho Estação Parque da Cachoeira Índice: nan : nan</div>`)[0];
-                popup_60d5c1b2a15484768b4265904eae3b7d.setContent(html_3ab4053c6902dd8afa8849c72b395f69);
+                var html_3259b08899279bc6c757a42b297cd74c = $(`<div id="html_3259b08899279bc6c757a42b297cd74c" style="width: 100.0%; height: 100.0%;">Brumadinho Estação Parque da Cachoeira Índice: nan : nan</div>`)[0];
+                popup_7c592ae0d8370ac3cdf23fe249b56742.setContent(html_3259b08899279bc6c757a42b297cd74c);
             
         
 
-        circle_marker_b8a5e756d69746f0626e3e949a6280b3.bindPopup(popup_60d5c1b2a15484768b4265904eae3b7d)
+        circle_marker_4b26eb607a3341962b211f62ed3d32d9.bindPopup(popup_7c592ae0d8370ac3cdf23fe249b56742)
         ;
 
         
     
     
-            circle_marker_b8a5e756d69746f0626e3e949a6280b3.bindTooltip(
+            circle_marker_4b26eb607a3341962b211f62ed3d32d9.bindTooltip(
                 `<div>
                      Estação Parque da Cachoeira
                  </div>`,
@@ -906,14 +947,14 @@
             );
         
     
-            var marker_acf4dd1a93461e5952ebeba3ae7d7d7b = L.marker(
+            var marker_5e15fbb87465abb38d937eee1fa9476e = L.marker(
                 [-20.515166666666666, -43.861],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_f3ec6e8d7b12673186aab8ac122b805d = L.divIcon({
+            var div_icon_ab7c74da3755be4c386390abea7d70a7 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e21.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -922,7 +963,7 @@
         
     
                 {
-                    const element = marker_acf4dd1a93461e5952ebeba3ae7d7d7b.getElement();
+                    const element = marker_5e15fbb87465abb38d937eee1fa9476e.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -930,33 +971,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_acf4dd1a93461e5952ebeba3ae7d7d7b.setIcon(div_icon_f3ec6e8d7b12673186aab8ac122b805d);
+                marker_5e15fbb87465abb38d937eee1fa9476e.setIcon(div_icon_ab7c74da3755be4c386390abea7d70a7);
             
     
-            var circle_marker_84f79d483e43ad405e91a94b21255c63 = L.circleMarker(
+            var circle_marker_ad605bca77e1e69ff124366da9bf36c4 = L.circleMarker(
                 [-20.515166666666666, -43.861],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_ff9f33bbe15106265524cd3e9f9f8082 = L.popup({
+        var popup_c797c83e79ad7fb3d942c82cd1b871ef = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_403c457d315a9b435ca3aad6f487e27f = $(`<div id="html_403c457d315a9b435ca3aad6f487e27f" style="width: 100.0%; height: 100.0%;">Congonhas Estação Basílica Índice: 21.0 : Ozônio</div>`)[0];
-                popup_ff9f33bbe15106265524cd3e9f9f8082.setContent(html_403c457d315a9b435ca3aad6f487e27f);
+                var html_428ff9e7c4dbeaa665f088cb982d7c91 = $(`<div id="html_428ff9e7c4dbeaa665f088cb982d7c91" style="width: 100.0%; height: 100.0%;">Congonhas Estação Basílica Índice: 21.0 : Ozônio</div>`)[0];
+                popup_c797c83e79ad7fb3d942c82cd1b871ef.setContent(html_428ff9e7c4dbeaa665f088cb982d7c91);
             
         
 
-        circle_marker_84f79d483e43ad405e91a94b21255c63.bindPopup(popup_ff9f33bbe15106265524cd3e9f9f8082)
+        circle_marker_ad605bca77e1e69ff124366da9bf36c4.bindPopup(popup_c797c83e79ad7fb3d942c82cd1b871ef)
         ;
 
         
     
     
-            circle_marker_84f79d483e43ad405e91a94b21255c63.bindTooltip(
+            circle_marker_ad605bca77e1e69ff124366da9bf36c4.bindTooltip(
                 `<div>
                      Estação Basílica
                  </div>`,
@@ -966,14 +1007,14 @@
             );
         
     
-            var marker_5a2ad9ec8ef7c7c8841eb769eaf4cd00 = L.marker(
+            var marker_12b1c52e6c6290abdf7bb9cd79027d54 = L.marker(
                 [-20.521019444444445, -43.82953888888889],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_52b593e7dd7a8bfbc1fe2c3d894fe64a = L.divIcon({
+            var div_icon_7397cc3396ca3ca85ec9c21e16cd9ab2 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e9.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -982,7 +1023,7 @@
         
     
                 {
-                    const element = marker_5a2ad9ec8ef7c7c8841eb769eaf4cd00.getElement();
+                    const element = marker_12b1c52e6c6290abdf7bb9cd79027d54.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -990,33 +1031,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_5a2ad9ec8ef7c7c8841eb769eaf4cd00.setIcon(div_icon_52b593e7dd7a8bfbc1fe2c3d894fe64a);
+                marker_12b1c52e6c6290abdf7bb9cd79027d54.setIcon(div_icon_7397cc3396ca3ca85ec9c21e16cd9ab2);
             
     
-            var circle_marker_894de8e5b9f61eae0334038b85607b23 = L.circleMarker(
+            var circle_marker_89fb11fae1f204a0cdc39f46b23ae920 = L.circleMarker(
                 [-20.521019444444445, -43.82953888888889],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_245b8183fe51c8ca68fcc6fa0af6f36b = L.popup({
+        var popup_31b2e9c644e09d7b6aa0c723a1ee33fe = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_c5542bdfe4bbe707a9abe577631d4392 = $(`<div id="html_c5542bdfe4bbe707a9abe577631d4392" style="width: 100.0%; height: 100.0%;">Congonhas Estação Jardim Profeta Índice: 9.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_245b8183fe51c8ca68fcc6fa0af6f36b.setContent(html_c5542bdfe4bbe707a9abe577631d4392);
+                var html_2d1dff7dfb81b586f2763f96ef051ee8 = $(`<div id="html_2d1dff7dfb81b586f2763f96ef051ee8" style="width: 100.0%; height: 100.0%;">Congonhas Estação Jardim Profeta Índice: 9.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_31b2e9c644e09d7b6aa0c723a1ee33fe.setContent(html_2d1dff7dfb81b586f2763f96ef051ee8);
             
         
 
-        circle_marker_894de8e5b9f61eae0334038b85607b23.bindPopup(popup_245b8183fe51c8ca68fcc6fa0af6f36b)
+        circle_marker_89fb11fae1f204a0cdc39f46b23ae920.bindPopup(popup_31b2e9c644e09d7b6aa0c723a1ee33fe)
         ;
 
         
     
     
-            circle_marker_894de8e5b9f61eae0334038b85607b23.bindTooltip(
+            circle_marker_89fb11fae1f204a0cdc39f46b23ae920.bindTooltip(
                 `<div>
                      Estação Jardim Profeta
                  </div>`,
@@ -1026,14 +1067,14 @@
             );
         
     
-            var marker_33913126ece0875f835cbff86737b00d = L.marker(
+            var marker_8056c7e3da98e02ed0ab4675ae168e54 = L.marker(
                 [-20.500422222222223, -43.855777777777774],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_1e7a4d366ac36beb5eec58f2d08907b9 = L.divIcon({
+            var div_icon_4712e760d70e461e8b6d08dcc2c2ae04 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e21.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1042,7 +1083,7 @@
         
     
                 {
-                    const element = marker_33913126ece0875f835cbff86737b00d.getElement();
+                    const element = marker_8056c7e3da98e02ed0ab4675ae168e54.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1050,33 +1091,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_33913126ece0875f835cbff86737b00d.setIcon(div_icon_1e7a4d366ac36beb5eec58f2d08907b9);
+                marker_8056c7e3da98e02ed0ab4675ae168e54.setIcon(div_icon_4712e760d70e461e8b6d08dcc2c2ae04);
             
     
-            var circle_marker_7256a34096c0fd7cec92a1d6af1c8049 = L.circleMarker(
+            var circle_marker_827e3efb20f2ba755a631693370dd904 = L.circleMarker(
                 [-20.500422222222223, -43.855777777777774],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_9459327b04e2a01574277fadadb829a7 = L.popup({
+        var popup_e7843c8e34d294d94be5b41d484bf5e4 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_9726c7f922b9a1d1c6bd90d3193ffb40 = $(`<div id="html_9726c7f922b9a1d1c6bd90d3193ffb40" style="width: 100.0%; height: 100.0%;">Congonhas Estação Matriz Índice: 21.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_9459327b04e2a01574277fadadb829a7.setContent(html_9726c7f922b9a1d1c6bd90d3193ffb40);
+                var html_e8877e542fd435dc602ad565c5e602fe = $(`<div id="html_e8877e542fd435dc602ad565c5e602fe" style="width: 100.0%; height: 100.0%;">Congonhas Estação Matriz Índice: 21.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_e7843c8e34d294d94be5b41d484bf5e4.setContent(html_e8877e542fd435dc602ad565c5e602fe);
             
         
 
-        circle_marker_7256a34096c0fd7cec92a1d6af1c8049.bindPopup(popup_9459327b04e2a01574277fadadb829a7)
+        circle_marker_827e3efb20f2ba755a631693370dd904.bindPopup(popup_e7843c8e34d294d94be5b41d484bf5e4)
         ;
 
         
     
     
-            circle_marker_7256a34096c0fd7cec92a1d6af1c8049.bindTooltip(
+            circle_marker_827e3efb20f2ba755a631693370dd904.bindTooltip(
                 `<div>
                      Estação Matriz
                  </div>`,
@@ -1086,14 +1127,14 @@
             );
         
     
-            var marker_520716dc0cf4deae30ccf4afd3e6c725 = L.marker(
+            var marker_429872497dbc6969cdb20423ef0f06e7 = L.marker(
                 [-20.48856111111111, -43.86151111111111],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_c58acc67dc85c6d3d51673128c09e64c = L.divIcon({
+            var div_icon_4e5e8cc647a1f65648daa9cca40c0d02 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e24.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1102,7 +1143,7 @@
         
     
                 {
-                    const element = marker_520716dc0cf4deae30ccf4afd3e6c725.getElement();
+                    const element = marker_429872497dbc6969cdb20423ef0f06e7.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1110,33 +1151,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_520716dc0cf4deae30ccf4afd3e6c725.setIcon(div_icon_c58acc67dc85c6d3d51673128c09e64c);
+                marker_429872497dbc6969cdb20423ef0f06e7.setIcon(div_icon_4e5e8cc647a1f65648daa9cca40c0d02);
             
     
-            var circle_marker_6606708e33d9edce9aecae6270d55e2f = L.circleMarker(
+            var circle_marker_9c98cb765f17f46cdc232e899dd0ca1e = L.circleMarker(
                 [-20.48856111111111, -43.86151111111111],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_a4d1e2d6dc0a2fb80ed162aa090fbaae = L.popup({
+        var popup_a6e8011c53eb0cfd93ef82dd1055e444 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_bee8819a29459e8eea9b820f30510454 = $(`<div id="html_bee8819a29459e8eea9b820f30510454" style="width: 100.0%; height: 100.0%;">Congonhas Estação Novo Plataforma Índice: 24.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_a4d1e2d6dc0a2fb80ed162aa090fbaae.setContent(html_bee8819a29459e8eea9b820f30510454);
+                var html_6b866c88d7f2651bbac78f7a6296470c = $(`<div id="html_6b866c88d7f2651bbac78f7a6296470c" style="width: 100.0%; height: 100.0%;">Congonhas Estação Novo Plataforma Índice: 24.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_a6e8011c53eb0cfd93ef82dd1055e444.setContent(html_6b866c88d7f2651bbac78f7a6296470c);
             
         
 
-        circle_marker_6606708e33d9edce9aecae6270d55e2f.bindPopup(popup_a4d1e2d6dc0a2fb80ed162aa090fbaae)
+        circle_marker_9c98cb765f17f46cdc232e899dd0ca1e.bindPopup(popup_a6e8011c53eb0cfd93ef82dd1055e444)
         ;
 
         
     
     
-            circle_marker_6606708e33d9edce9aecae6270d55e2f.bindTooltip(
+            circle_marker_9c98cb765f17f46cdc232e899dd0ca1e.bindTooltip(
                 `<div>
                      Estação Novo Plataforma
                  </div>`,
@@ -1146,14 +1187,14 @@
             );
         
     
-            var marker_914ddcdba6fa04ec6734eba1e3257ddc = L.marker(
+            var marker_073644cbeef58b9664afe0e762a1feaf = L.marker(
                 [-20.44708333333333, -43.84118888888889],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_9f5fa546b4d441cd9a348dd88dc0c91d = L.divIcon({
+            var div_icon_5a19029da784564c79a1c3f93c13f3d4 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e16.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1162,7 +1203,7 @@
         
     
                 {
-                    const element = marker_914ddcdba6fa04ec6734eba1e3257ddc.getElement();
+                    const element = marker_073644cbeef58b9664afe0e762a1feaf.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1170,33 +1211,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_914ddcdba6fa04ec6734eba1e3257ddc.setIcon(div_icon_9f5fa546b4d441cd9a348dd88dc0c91d);
+                marker_073644cbeef58b9664afe0e762a1feaf.setIcon(div_icon_5a19029da784564c79a1c3f93c13f3d4);
             
     
-            var circle_marker_10c05fb1e60bf995f55f2baea9958762 = L.circleMarker(
+            var circle_marker_c4a6f11b6edac6528522b892b6ce10bc = L.circleMarker(
                 [-20.44708333333333, -43.84118888888889],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_6a789cc583947dc449ae696c1ca13d60 = L.popup({
+        var popup_17fbfba2cf55e575c0274521ac6a891a = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_3ef22276175652491b248b346f7d7a5f = $(`<div id="html_3ef22276175652491b248b346f7d7a5f" style="width: 100.0%; height: 100.0%;">Congonhas Estação Pires Índice: 16.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_6a789cc583947dc449ae696c1ca13d60.setContent(html_3ef22276175652491b248b346f7d7a5f);
+                var html_b0bcdebf2ea51e9e0e0c934e630d3c8c = $(`<div id="html_b0bcdebf2ea51e9e0e0c934e630d3c8c" style="width: 100.0%; height: 100.0%;">Congonhas Estação Pires Índice: 16.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_17fbfba2cf55e575c0274521ac6a891a.setContent(html_b0bcdebf2ea51e9e0e0c934e630d3c8c);
             
         
 
-        circle_marker_10c05fb1e60bf995f55f2baea9958762.bindPopup(popup_6a789cc583947dc449ae696c1ca13d60)
+        circle_marker_c4a6f11b6edac6528522b892b6ce10bc.bindPopup(popup_17fbfba2cf55e575c0274521ac6a891a)
         ;
 
         
     
     
-            circle_marker_10c05fb1e60bf995f55f2baea9958762.bindTooltip(
+            circle_marker_c4a6f11b6edac6528522b892b6ce10bc.bindTooltip(
                 `<div>
                      Estação Pires
                  </div>`,
@@ -1206,14 +1247,14 @@
             );
         
     
-            var marker_caef8d349bc68f5f988bf4899b5bfb7e = L.marker(
+            var marker_b5ce5785b2d547b4b7413dcc1c79a364 = L.marker(
                 [-19.530986111111112, -42.627827777777775],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_619866e59ded9abb474e92455a688dae = L.divIcon({
+            var div_icon_15c9211ec71a5a61ddda01bb7790b4ec = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e32.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1222,7 +1263,7 @@
         
     
                 {
-                    const element = marker_caef8d349bc68f5f988bf4899b5bfb7e.getElement();
+                    const element = marker_b5ce5785b2d547b4b7413dcc1c79a364.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1230,33 +1271,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_caef8d349bc68f5f988bf4899b5bfb7e.setIcon(div_icon_619866e59ded9abb474e92455a688dae);
+                marker_b5ce5785b2d547b4b7413dcc1c79a364.setIcon(div_icon_15c9211ec71a5a61ddda01bb7790b4ec);
             
     
-            var circle_marker_c139af997b545d5e50c325d86652da4c = L.circleMarker(
+            var circle_marker_619b4edde9f3471d7bcf7212a24759fe = L.circleMarker(
                 [-19.530986111111112, -42.627827777777775],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_d269afeff81f74139a4599478383da19 = L.popup({
+        var popup_21c0d7ced275a820c00be41d3c31e68e = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_7c0438a420a389aa0f3dbda5075c6270 = $(`<div id="html_7c0438a420a389aa0f3dbda5075c6270" style="width: 100.0%; height: 100.0%;">Coronel Fabriciano Estação SENAC Vale do Aço Índice: 32.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_d269afeff81f74139a4599478383da19.setContent(html_7c0438a420a389aa0f3dbda5075c6270);
+                var html_167be5c3687d534839aafb1092001c91 = $(`<div id="html_167be5c3687d534839aafb1092001c91" style="width: 100.0%; height: 100.0%;">Coronel Fabriciano Estação SENAC Vale do Aço Índice: 32.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_21c0d7ced275a820c00be41d3c31e68e.setContent(html_167be5c3687d534839aafb1092001c91);
             
         
 
-        circle_marker_c139af997b545d5e50c325d86652da4c.bindPopup(popup_d269afeff81f74139a4599478383da19)
+        circle_marker_619b4edde9f3471d7bcf7212a24759fe.bindPopup(popup_21c0d7ced275a820c00be41d3c31e68e)
         ;
 
         
     
     
-            circle_marker_c139af997b545d5e50c325d86652da4c.bindTooltip(
+            circle_marker_619b4edde9f3471d7bcf7212a24759fe.bindTooltip(
                 `<div>
                      Estação SENAC Vale do Aço
                  </div>`,
@@ -1266,14 +1307,14 @@
             );
         
     
-            var marker_c84e8291abb9eb8fa3ddfd6f2846a796 = L.marker(
+            var marker_cc98787302d652b671b63342bc161b4c = L.marker(
                 [-19.98758611111111, -44.08631388888889],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_5dd3ecf9cb37eeddabdf19efca72ade6 = L.divIcon({
+            var div_icon_9ecc08da681949ab24622689707cabc5 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e41.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1282,7 +1323,7 @@
         
     
                 {
-                    const element = marker_c84e8291abb9eb8fa3ddfd6f2846a796.getElement();
+                    const element = marker_cc98787302d652b671b63342bc161b4c.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1290,33 +1331,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_c84e8291abb9eb8fa3ddfd6f2846a796.setIcon(div_icon_5dd3ecf9cb37eeddabdf19efca72ade6);
+                marker_cc98787302d652b671b63342bc161b4c.setIcon(div_icon_9ecc08da681949ab24622689707cabc5);
             
     
-            var circle_marker_08b865c2eeb5ef0ecc02ed8ccc89f2a4 = L.circleMarker(
+            var circle_marker_31dbec4d0dc307110b214fa00f802215 = L.circleMarker(
                 [-19.98758611111111, -44.08631388888889],
                 {"bubblingMouseEvents": true, "color": "darkgoldenrod", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gold", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_4f01adf2c6f7b3d5f9d9ff085d96e404 = L.popup({
+        var popup_2653a7fc5b03ad260d8be32507f60a24 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_caab8f22781d25bf09c54d8d0b9edc16 = $(`<div id="html_caab8f22781d25bf09c54d8d0b9edc16" style="width: 100.0%; height: 100.0%;">Ibirité Estação Cascata Índice: 41.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_4f01adf2c6f7b3d5f9d9ff085d96e404.setContent(html_caab8f22781d25bf09c54d8d0b9edc16);
+                var html_aa34f4cdbf2e20f39d836e3f57466605 = $(`<div id="html_aa34f4cdbf2e20f39d836e3f57466605" style="width: 100.0%; height: 100.0%;">Ibirité Estação Cascata Índice: 41.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_2653a7fc5b03ad260d8be32507f60a24.setContent(html_aa34f4cdbf2e20f39d836e3f57466605);
             
         
 
-        circle_marker_08b865c2eeb5ef0ecc02ed8ccc89f2a4.bindPopup(popup_4f01adf2c6f7b3d5f9d9ff085d96e404)
+        circle_marker_31dbec4d0dc307110b214fa00f802215.bindPopup(popup_2653a7fc5b03ad260d8be32507f60a24)
         ;
 
         
     
     
-            circle_marker_08b865c2eeb5ef0ecc02ed8ccc89f2a4.bindTooltip(
+            circle_marker_31dbec4d0dc307110b214fa00f802215.bindTooltip(
                 `<div>
                      Estação Cascata
                  </div>`,
@@ -1326,14 +1367,14 @@
             );
         
     
-            var marker_fa109f76bc5acda4cfef38e18e850071 = L.marker(
+            var marker_5bc681f3b3bfc43290ea2fc08a6d2016 = L.marker(
                 [-20.00396388888889, -44.059691666666666],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_88b459df4ac9c0a182b8306ee8f8c63b = L.divIcon({
+            var div_icon_8f8e48323ecf384aa6eba16fcc65fe76 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003enan\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1342,7 +1383,7 @@
         
     
                 {
-                    const element = marker_fa109f76bc5acda4cfef38e18e850071.getElement();
+                    const element = marker_5bc681f3b3bfc43290ea2fc08a6d2016.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1350,33 +1391,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_fa109f76bc5acda4cfef38e18e850071.setIcon(div_icon_88b459df4ac9c0a182b8306ee8f8c63b);
+                marker_5bc681f3b3bfc43290ea2fc08a6d2016.setIcon(div_icon_8f8e48323ecf384aa6eba16fcc65fe76);
             
     
-            var circle_marker_0cfdad26303623fd75bb07ba17ed19d0 = L.circleMarker(
+            var circle_marker_013d7d2b7db6f8f463bbe7058b6c9569 = L.circleMarker(
                 [-20.00396388888889, -44.059691666666666],
                 {"bubblingMouseEvents": true, "color": "dimgrey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_45c20c7319ab24f15dfded9064b6fcbf = L.popup({
+        var popup_97dc736b297891b3f709b70d6a90a093 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_522454a246cf974128c80e9b92ca966a = $(`<div id="html_522454a246cf974128c80e9b92ca966a" style="width: 100.0%; height: 100.0%;">Ibirité Estação Piratininga Índice: nan : nan</div>`)[0];
-                popup_45c20c7319ab24f15dfded9064b6fcbf.setContent(html_522454a246cf974128c80e9b92ca966a);
+                var html_cf85972e55d070fd6fc054f3c586424d = $(`<div id="html_cf85972e55d070fd6fc054f3c586424d" style="width: 100.0%; height: 100.0%;">Ibirité Estação Piratininga Índice: nan : nan</div>`)[0];
+                popup_97dc736b297891b3f709b70d6a90a093.setContent(html_cf85972e55d070fd6fc054f3c586424d);
             
         
 
-        circle_marker_0cfdad26303623fd75bb07ba17ed19d0.bindPopup(popup_45c20c7319ab24f15dfded9064b6fcbf)
+        circle_marker_013d7d2b7db6f8f463bbe7058b6c9569.bindPopup(popup_97dc736b297891b3f709b70d6a90a093)
         ;
 
         
     
     
-            circle_marker_0cfdad26303623fd75bb07ba17ed19d0.bindTooltip(
+            circle_marker_013d7d2b7db6f8f463bbe7058b6c9569.bindTooltip(
                 `<div>
                      Estação Piratininga
                  </div>`,
@@ -1386,14 +1427,14 @@
             );
         
     
-            var marker_a43bb0affccf3d26996c20090492bbf4 = L.marker(
+            var marker_7289cf22e445b089fa50b792ad2b8cfa = L.marker(
                 [-19.49861111111111, -42.54138888888889],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_cd9d528751396d55513f593765248df9 = L.divIcon({
+            var div_icon_ffb27c9b5b002cfdd0ade70bbcb46b96 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e11.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1402,7 +1443,7 @@
         
     
                 {
-                    const element = marker_a43bb0affccf3d26996c20090492bbf4.getElement();
+                    const element = marker_7289cf22e445b089fa50b792ad2b8cfa.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1410,33 +1451,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_a43bb0affccf3d26996c20090492bbf4.setIcon(div_icon_cd9d528751396d55513f593765248df9);
+                marker_7289cf22e445b089fa50b792ad2b8cfa.setIcon(div_icon_ffb27c9b5b002cfdd0ade70bbcb46b96);
             
     
-            var circle_marker_631b0b2e0f031684b0da4a8e232d286d = L.circleMarker(
+            var circle_marker_2eee386d99e62d0faea896be4efe6250 = L.circleMarker(
                 [-19.49861111111111, -42.54138888888889],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_5e7d1551c5838c52826c53dbdae36ef6 = L.popup({
+        var popup_563d56264ffac4548694c3ef02e31b84 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_46ef6a8020d89a992748d16b1a707e4f = $(`<div id="html_46ef6a8020d89a992748d16b1a707e4f" style="width: 100.0%; height: 100.0%;">Ipatinga Estação Bairro das Águas Índice: 11.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_5e7d1551c5838c52826c53dbdae36ef6.setContent(html_46ef6a8020d89a992748d16b1a707e4f);
+                var html_c948ed98fed4349f38995a18b15f1dc4 = $(`<div id="html_c948ed98fed4349f38995a18b15f1dc4" style="width: 100.0%; height: 100.0%;">Ipatinga Estação Bairro das Águas Índice: 11.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_563d56264ffac4548694c3ef02e31b84.setContent(html_c948ed98fed4349f38995a18b15f1dc4);
             
         
 
-        circle_marker_631b0b2e0f031684b0da4a8e232d286d.bindPopup(popup_5e7d1551c5838c52826c53dbdae36ef6)
+        circle_marker_2eee386d99e62d0faea896be4efe6250.bindPopup(popup_563d56264ffac4548694c3ef02e31b84)
         ;
 
         
     
     
-            circle_marker_631b0b2e0f031684b0da4a8e232d286d.bindTooltip(
+            circle_marker_2eee386d99e62d0faea896be4efe6250.bindTooltip(
                 `<div>
                      Estação Bairro das Águas
                  </div>`,
@@ -1446,14 +1487,14 @@
             );
         
     
-            var marker_18b3dd93e1cef6e37fc2ebdc160ac56d = L.marker(
+            var marker_02c754fb780c41227507c329b813053b = L.marker(
                 [-19.51176388888889, -42.557094444444445],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_6587136a7838882dbd9448ed2e50ad95 = L.divIcon({
+            var div_icon_ae8c5cd85a664a1136d0add1bbcc2087 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e22.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1462,7 +1503,7 @@
         
     
                 {
-                    const element = marker_18b3dd93e1cef6e37fc2ebdc160ac56d.getElement();
+                    const element = marker_02c754fb780c41227507c329b813053b.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1470,33 +1511,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_18b3dd93e1cef6e37fc2ebdc160ac56d.setIcon(div_icon_6587136a7838882dbd9448ed2e50ad95);
+                marker_02c754fb780c41227507c329b813053b.setIcon(div_icon_ae8c5cd85a664a1136d0add1bbcc2087);
             
     
-            var circle_marker_cd754a4b7874bd19115f3310dbca555e = L.circleMarker(
+            var circle_marker_1c7611767ec126b38362860fb513c7bd = L.circleMarker(
                 [-19.51176388888889, -42.557094444444445],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_6c3ed9b2856c5eb1bb9ece9d868f5dc5 = L.popup({
+        var popup_d09581615750eba9e00f8e4213effddf = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_8171fabdae703514a4dd181f986da6ab = $(`<div id="html_8171fabdae703514a4dd181f986da6ab" style="width: 100.0%; height: 100.0%;">Ipatinga Estação Bom Retiro Índice: 22.0 : Ozônio</div>`)[0];
-                popup_6c3ed9b2856c5eb1bb9ece9d868f5dc5.setContent(html_8171fabdae703514a4dd181f986da6ab);
+                var html_b4d8dfdac083e1db46f3f58764b0c251 = $(`<div id="html_b4d8dfdac083e1db46f3f58764b0c251" style="width: 100.0%; height: 100.0%;">Ipatinga Estação Bom Retiro Índice: 22.0 : Ozônio</div>`)[0];
+                popup_d09581615750eba9e00f8e4213effddf.setContent(html_b4d8dfdac083e1db46f3f58764b0c251);
             
         
 
-        circle_marker_cd754a4b7874bd19115f3310dbca555e.bindPopup(popup_6c3ed9b2856c5eb1bb9ece9d868f5dc5)
+        circle_marker_1c7611767ec126b38362860fb513c7bd.bindPopup(popup_d09581615750eba9e00f8e4213effddf)
         ;
 
         
     
     
-            circle_marker_cd754a4b7874bd19115f3310dbca555e.bindTooltip(
+            circle_marker_1c7611767ec126b38362860fb513c7bd.bindTooltip(
                 `<div>
                      Estação Bom Retiro
                  </div>`,
@@ -1506,14 +1547,14 @@
             );
         
     
-            var marker_c49274c18957f979053caba5b344e88d = L.marker(
+            var marker_d2b77c3123f6fb3beb48990bd2683562 = L.marker(
                 [-19.491366666666668, -42.52873888888889],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_8d4bcad90cbf7189a82681f9316aaa2f = L.divIcon({
+            var div_icon_570d2fb151ff2799bc0450dad6d91905 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e33.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1522,7 +1563,7 @@
         
     
                 {
-                    const element = marker_c49274c18957f979053caba5b344e88d.getElement();
+                    const element = marker_d2b77c3123f6fb3beb48990bd2683562.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1530,33 +1571,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_c49274c18957f979053caba5b344e88d.setIcon(div_icon_8d4bcad90cbf7189a82681f9316aaa2f);
+                marker_d2b77c3123f6fb3beb48990bd2683562.setIcon(div_icon_570d2fb151ff2799bc0450dad6d91905);
             
     
-            var circle_marker_115c699f62fbce427da7916642098e47 = L.circleMarker(
+            var circle_marker_3ed95fb37e727d516eb5a23ebd80f5e9 = L.circleMarker(
                 [-19.491366666666668, -42.52873888888889],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_e473fdabd527258c6cffb5528a8aed11 = L.popup({
+        var popup_b9fb6e8767e2a7b2b6772ea80034d145 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_d5ae4cd216ee2cbf8a98e9363f982dd5 = $(`<div id="html_d5ae4cd216ee2cbf8a98e9363f982dd5" style="width: 100.0%; height: 100.0%;">Ipatinga Estação Cariru Índice: 33.0 : Ozônio</div>`)[0];
-                popup_e473fdabd527258c6cffb5528a8aed11.setContent(html_d5ae4cd216ee2cbf8a98e9363f982dd5);
+                var html_5bdab108ad9cf5def5d28056e4816853 = $(`<div id="html_5bdab108ad9cf5def5d28056e4816853" style="width: 100.0%; height: 100.0%;">Ipatinga Estação Cariru Índice: 33.0 : Ozônio</div>`)[0];
+                popup_b9fb6e8767e2a7b2b6772ea80034d145.setContent(html_5bdab108ad9cf5def5d28056e4816853);
             
         
 
-        circle_marker_115c699f62fbce427da7916642098e47.bindPopup(popup_e473fdabd527258c6cffb5528a8aed11)
+        circle_marker_3ed95fb37e727d516eb5a23ebd80f5e9.bindPopup(popup_b9fb6e8767e2a7b2b6772ea80034d145)
         ;
 
         
     
     
-            circle_marker_115c699f62fbce427da7916642098e47.bindTooltip(
+            circle_marker_3ed95fb37e727d516eb5a23ebd80f5e9.bindTooltip(
                 `<div>
                      Estação Cariru
                  </div>`,
@@ -1566,14 +1607,14 @@
             );
         
     
-            var marker_ca78854fc6c5e5754c06c1164d317845 = L.marker(
+            var marker_d46af00ddda8c9d2a72821b69ad70095 = L.marker(
                 [-19.46117222222222, -42.560205555555555],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_2ee2204ca77ae6540e1cf50632ad0076 = L.divIcon({
+            var div_icon_2c9967759a366cdf51acf0e797f8c919 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e27.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1582,7 +1623,7 @@
         
     
                 {
-                    const element = marker_ca78854fc6c5e5754c06c1164d317845.getElement();
+                    const element = marker_d46af00ddda8c9d2a72821b69ad70095.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1590,33 +1631,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_ca78854fc6c5e5754c06c1164d317845.setIcon(div_icon_2ee2204ca77ae6540e1cf50632ad0076);
+                marker_d46af00ddda8c9d2a72821b69ad70095.setIcon(div_icon_2c9967759a366cdf51acf0e797f8c919);
             
     
-            var circle_marker_9e808665eaf0fc13c19ae69af6cf9874 = L.circleMarker(
+            var circle_marker_ee963c59fe1c05c99b70e0de21ebaf29 = L.circleMarker(
                 [-19.46117222222222, -42.560205555555555],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_6e592dafac4b8e6d9c65252742f42510 = L.popup({
+        var popup_688329b97445a47ba23de1ae22cdb61f = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_8cc3a0739e6ef7f0a341a12269898714 = $(`<div id="html_8cc3a0739e6ef7f0a341a12269898714" style="width: 100.0%; height: 100.0%;">Ipatinga Estação Cidade Nobre Índice: 27.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_6e592dafac4b8e6d9c65252742f42510.setContent(html_8cc3a0739e6ef7f0a341a12269898714);
+                var html_65c712aa9ac501db2067db6efd74b55c = $(`<div id="html_65c712aa9ac501db2067db6efd74b55c" style="width: 100.0%; height: 100.0%;">Ipatinga Estação Cidade Nobre Índice: 27.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_688329b97445a47ba23de1ae22cdb61f.setContent(html_65c712aa9ac501db2067db6efd74b55c);
             
         
 
-        circle_marker_9e808665eaf0fc13c19ae69af6cf9874.bindPopup(popup_6e592dafac4b8e6d9c65252742f42510)
+        circle_marker_ee963c59fe1c05c99b70e0de21ebaf29.bindPopup(popup_688329b97445a47ba23de1ae22cdb61f)
         ;
 
         
     
     
-            circle_marker_9e808665eaf0fc13c19ae69af6cf9874.bindTooltip(
+            circle_marker_ee963c59fe1c05c99b70e0de21ebaf29.bindTooltip(
                 `<div>
                      Estação Cidade Nobre
                  </div>`,
@@ -1626,14 +1667,14 @@
             );
         
     
-            var marker_64a0208b184459de761a8ab5abb3bb55 = L.marker(
+            var marker_9d3620b876396f9724adeb5d16465f52 = L.marker(
                 [-19.467177777777778, -42.52503055555555],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_cb26b3d1c17e8e56b5e52a6baaa37251 = L.divIcon({
+            var div_icon_1cf204eead821e7d737a8b3115c15ed3 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e25.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1642,7 +1683,7 @@
         
     
                 {
-                    const element = marker_64a0208b184459de761a8ab5abb3bb55.getElement();
+                    const element = marker_9d3620b876396f9724adeb5d16465f52.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1650,33 +1691,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_64a0208b184459de761a8ab5abb3bb55.setIcon(div_icon_cb26b3d1c17e8e56b5e52a6baaa37251);
+                marker_9d3620b876396f9724adeb5d16465f52.setIcon(div_icon_1cf204eead821e7d737a8b3115c15ed3);
             
     
-            var circle_marker_f5a6c7843cb7f3e5d48bbd27e80634a6 = L.circleMarker(
+            var circle_marker_733da9eaef4c735755d27f5d22c85978 = L.circleMarker(
                 [-19.467177777777778, -42.52503055555555],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_27b8a80e10e68465ea02ea1362b02f19 = L.popup({
+        var popup_21cf74f01f190e0830b3039a28450ef6 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_cad484b4a4a881fca090596a66db77f3 = $(`<div id="html_cad484b4a4a881fca090596a66db77f3" style="width: 100.0%; height: 100.0%;">Ipatinga Estação Veneza Índice: 25.0 : Ozônio</div>`)[0];
-                popup_27b8a80e10e68465ea02ea1362b02f19.setContent(html_cad484b4a4a881fca090596a66db77f3);
+                var html_03c64b92c5419f42db84d19d4a79359b = $(`<div id="html_03c64b92c5419f42db84d19d4a79359b" style="width: 100.0%; height: 100.0%;">Ipatinga Estação Veneza Índice: 25.0 : Ozônio</div>`)[0];
+                popup_21cf74f01f190e0830b3039a28450ef6.setContent(html_03c64b92c5419f42db84d19d4a79359b);
             
         
 
-        circle_marker_f5a6c7843cb7f3e5d48bbd27e80634a6.bindPopup(popup_27b8a80e10e68465ea02ea1362b02f19)
+        circle_marker_733da9eaef4c735755d27f5d22c85978.bindPopup(popup_21cf74f01f190e0830b3039a28450ef6)
         ;
 
         
     
     
-            circle_marker_f5a6c7843cb7f3e5d48bbd27e80634a6.bindTooltip(
+            circle_marker_733da9eaef4c735755d27f5d22c85978.bindTooltip(
                 `<div>
                      Estação Veneza
                  </div>`,
@@ -1686,14 +1727,14 @@
             );
         
     
-            var marker_6fdaf2c2a20ead4b9c07a6d4f0ce1058 = L.marker(
+            var marker_292df0e57cc86d94a2e7b33dbc9eeada = L.marker(
                 [-19.654166666666665, -43.23741111111111],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_955c9bf2206829daeff154b9b73559f6 = L.divIcon({
+            var div_icon_bd9171e1c8388a7b3d6b991abe087c51 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e18.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1702,7 +1743,7 @@
         
     
                 {
-                    const element = marker_6fdaf2c2a20ead4b9c07a6d4f0ce1058.getElement();
+                    const element = marker_292df0e57cc86d94a2e7b33dbc9eeada.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1710,33 +1751,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_6fdaf2c2a20ead4b9c07a6d4f0ce1058.setIcon(div_icon_955c9bf2206829daeff154b9b73559f6);
+                marker_292df0e57cc86d94a2e7b33dbc9eeada.setIcon(div_icon_bd9171e1c8388a7b3d6b991abe087c51);
             
     
-            var circle_marker_9a4db5f40e3b60001dea2dea1af6e928 = L.circleMarker(
+            var circle_marker_2a28737d0012c7111740ef3efd63e0cf = L.circleMarker(
                 [-19.654166666666665, -43.23741111111111],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_4667721657d8e4ccaebcaab633da8987 = L.popup({
+        var popup_3e7ddc43269580d10826c4380d95c0f8 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_255a3001807ae8cc4b362f5fe3fdc056 = $(`<div id="html_255a3001807ae8cc4b362f5fe3fdc056" style="width: 100.0%; height: 100.0%;">Itabira Estação Felix Índice: 18.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_4667721657d8e4ccaebcaab633da8987.setContent(html_255a3001807ae8cc4b362f5fe3fdc056);
+                var html_8800546bbb9d09abfe86a93e19ca838b = $(`<div id="html_8800546bbb9d09abfe86a93e19ca838b" style="width: 100.0%; height: 100.0%;">Itabira Estação Felix Índice: 18.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_3e7ddc43269580d10826c4380d95c0f8.setContent(html_8800546bbb9d09abfe86a93e19ca838b);
             
         
 
-        circle_marker_9a4db5f40e3b60001dea2dea1af6e928.bindPopup(popup_4667721657d8e4ccaebcaab633da8987)
+        circle_marker_2a28737d0012c7111740ef3efd63e0cf.bindPopup(popup_3e7ddc43269580d10826c4380d95c0f8)
         ;
 
         
     
     
-            circle_marker_9a4db5f40e3b60001dea2dea1af6e928.bindTooltip(
+            circle_marker_2a28737d0012c7111740ef3efd63e0cf.bindTooltip(
                 `<div>
                      Estação Felix
                  </div>`,
@@ -1746,14 +1787,14 @@
             );
         
     
-            var marker_27fe56c3e46e750792d6c5f00de4a84b = L.marker(
+            var marker_3601b3fbb1ecb099c9923101c6af8b1b = L.marker(
                 [-19.63596666666667, -43.23744722222222],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_2b4d94879b09f6e1666d0c3b904b41d8 = L.divIcon({
+            var div_icon_84c8070ce0412c5045f5135f8145ca4d = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e28.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1762,7 +1803,7 @@
         
     
                 {
-                    const element = marker_27fe56c3e46e750792d6c5f00de4a84b.getElement();
+                    const element = marker_3601b3fbb1ecb099c9923101c6af8b1b.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1770,33 +1811,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_27fe56c3e46e750792d6c5f00de4a84b.setIcon(div_icon_2b4d94879b09f6e1666d0c3b904b41d8);
+                marker_3601b3fbb1ecb099c9923101c6af8b1b.setIcon(div_icon_84c8070ce0412c5045f5135f8145ca4d);
             
     
-            var circle_marker_f78fec99f1df0ab0edfaefaeddb622e5 = L.circleMarker(
+            var circle_marker_644561a8b04294d7dc5f2bada07cdcaf = L.circleMarker(
                 [-19.63596666666667, -43.23744722222222],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_ab75af040aaf862cd52f25b2aa3c42b0 = L.popup({
+        var popup_763d889a66e114ccd88ca8526845a266 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_99cc87dac9f22bfc2fd070dc7066f9f3 = $(`<div id="html_99cc87dac9f22bfc2fd070dc7066f9f3" style="width: 100.0%; height: 100.0%;">Itabira Estação Major Lage Índice: 28.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_ab75af040aaf862cd52f25b2aa3c42b0.setContent(html_99cc87dac9f22bfc2fd070dc7066f9f3);
+                var html_a7e3bb5dbac7b1051712a54d6b91d146 = $(`<div id="html_a7e3bb5dbac7b1051712a54d6b91d146" style="width: 100.0%; height: 100.0%;">Itabira Estação Major Lage Índice: 28.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_763d889a66e114ccd88ca8526845a266.setContent(html_a7e3bb5dbac7b1051712a54d6b91d146);
             
         
 
-        circle_marker_f78fec99f1df0ab0edfaefaeddb622e5.bindPopup(popup_ab75af040aaf862cd52f25b2aa3c42b0)
+        circle_marker_644561a8b04294d7dc5f2bada07cdcaf.bindPopup(popup_763d889a66e114ccd88ca8526845a266)
         ;
 
         
     
     
-            circle_marker_f78fec99f1df0ab0edfaefaeddb622e5.bindTooltip(
+            circle_marker_644561a8b04294d7dc5f2bada07cdcaf.bindTooltip(
                 `<div>
                      Estação Major Lage
                  </div>`,
@@ -1806,14 +1847,14 @@
             );
         
     
-            var marker_1ff7c105fc2950c50dfba01983691f85 = L.marker(
+            var marker_472c6e0c91b5b8753b7f16e700c634dc = L.marker(
                 [-19.63447222222222, -43.22197222222222],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_cb809500bf18a06691e30ccee42bc59c = L.divIcon({
+            var div_icon_06e0e913ab255e893b49b703fea581ab = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e23.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1822,7 +1863,7 @@
         
     
                 {
-                    const element = marker_1ff7c105fc2950c50dfba01983691f85.getElement();
+                    const element = marker_472c6e0c91b5b8753b7f16e700c634dc.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1830,33 +1871,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_1ff7c105fc2950c50dfba01983691f85.setIcon(div_icon_cb809500bf18a06691e30ccee42bc59c);
+                marker_472c6e0c91b5b8753b7f16e700c634dc.setIcon(div_icon_06e0e913ab255e893b49b703fea581ab);
             
     
-            var circle_marker_78c1c28445f6cc65ad67862a5fbd6c83 = L.circleMarker(
+            var circle_marker_098150af7146bc0e86e034c7fea9cabb = L.circleMarker(
                 [-19.63447222222222, -43.22197222222222],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_cf7f7755840ce60e41f9c8878eedbc20 = L.popup({
+        var popup_8ac3549a74666f7fe99a019824fa6501 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_736ececd23f9e433be1121ded61c7125 = $(`<div id="html_736ececd23f9e433be1121ded61c7125" style="width: 100.0%; height: 100.0%;">Itabira Estação Panorama Índice: 23.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_cf7f7755840ce60e41f9c8878eedbc20.setContent(html_736ececd23f9e433be1121ded61c7125);
+                var html_12f1b6fbfdcf104cfbc6cae474520e25 = $(`<div id="html_12f1b6fbfdcf104cfbc6cae474520e25" style="width: 100.0%; height: 100.0%;">Itabira Estação Panorama Índice: 23.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_8ac3549a74666f7fe99a019824fa6501.setContent(html_12f1b6fbfdcf104cfbc6cae474520e25);
             
         
 
-        circle_marker_78c1c28445f6cc65ad67862a5fbd6c83.bindPopup(popup_cf7f7755840ce60e41f9c8878eedbc20)
+        circle_marker_098150af7146bc0e86e034c7fea9cabb.bindPopup(popup_8ac3549a74666f7fe99a019824fa6501)
         ;
 
         
     
     
-            circle_marker_78c1c28445f6cc65ad67862a5fbd6c83.bindTooltip(
+            circle_marker_098150af7146bc0e86e034c7fea9cabb.bindTooltip(
                 `<div>
                      Estação Panorama
                  </div>`,
@@ -1866,14 +1907,14 @@
             );
         
     
-            var marker_e9a2c8d0ab324458493d9fc320587560 = L.marker(
+            var marker_f22c518f6b4e044d58798f4373e870f6 = L.marker(
                 [-19.619444444444444, -43.23079166666667],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_d6a3064a3d80b3ac5d04b4a73f59075d = L.divIcon({
+            var div_icon_0165649fe8b92531b587843ecd40609a = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e33.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1882,7 +1923,7 @@
         
     
                 {
-                    const element = marker_e9a2c8d0ab324458493d9fc320587560.getElement();
+                    const element = marker_f22c518f6b4e044d58798f4373e870f6.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1890,33 +1931,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_e9a2c8d0ab324458493d9fc320587560.setIcon(div_icon_d6a3064a3d80b3ac5d04b4a73f59075d);
+                marker_f22c518f6b4e044d58798f4373e870f6.setIcon(div_icon_0165649fe8b92531b587843ecd40609a);
             
     
-            var circle_marker_fe56ac1f0c9661e07e84983f1a815fce = L.circleMarker(
+            var circle_marker_c48fad8e212df71a849278753ad8de0b = L.circleMarker(
                 [-19.619444444444444, -43.23079166666667],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_4aab9c81e7daa89843be2a8ec1f3455b = L.popup({
+        var popup_725f2ddea357cea10a97662303ddebd3 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_fc0da408d013515a94faa8bceb5d13cb = $(`<div id="html_fc0da408d013515a94faa8bceb5d13cb" style="width: 100.0%; height: 100.0%;">Itabira Estação Pará Índice: 33.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_4aab9c81e7daa89843be2a8ec1f3455b.setContent(html_fc0da408d013515a94faa8bceb5d13cb);
+                var html_86ad1aa7b22e32790c81523a5e8febbe = $(`<div id="html_86ad1aa7b22e32790c81523a5e8febbe" style="width: 100.0%; height: 100.0%;">Itabira Estação Pará Índice: 33.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_725f2ddea357cea10a97662303ddebd3.setContent(html_86ad1aa7b22e32790c81523a5e8febbe);
             
         
 
-        circle_marker_fe56ac1f0c9661e07e84983f1a815fce.bindPopup(popup_4aab9c81e7daa89843be2a8ec1f3455b)
+        circle_marker_c48fad8e212df71a849278753ad8de0b.bindPopup(popup_725f2ddea357cea10a97662303ddebd3)
         ;
 
         
     
     
-            circle_marker_fe56ac1f0c9661e07e84983f1a815fce.bindTooltip(
+            circle_marker_c48fad8e212df71a849278753ad8de0b.bindTooltip(
                 `<div>
                      Estação Pará
                  </div>`,
@@ -1926,14 +1967,14 @@
             );
         
     
-            var marker_c172a52b295edcb2ccd1777ab54ed721 = L.marker(
+            var marker_f926c5702d7e2fde5cf0b3f408096301 = L.marker(
                 [-20.44185277777778, -43.82895833333333],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_edcbebc27999d85c71ee9afbdf3b7c8e = L.divIcon({
+            var div_icon_c3899e19b79b4f8ecc3aa600e31c43ea = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e10.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -1942,7 +1983,7 @@
         
     
                 {
-                    const element = marker_c172a52b295edcb2ccd1777ab54ed721.getElement();
+                    const element = marker_f926c5702d7e2fde5cf0b3f408096301.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1950,33 +1991,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_c172a52b295edcb2ccd1777ab54ed721.setIcon(div_icon_edcbebc27999d85c71ee9afbdf3b7c8e);
+                marker_f926c5702d7e2fde5cf0b3f408096301.setIcon(div_icon_c3899e19b79b4f8ecc3aa600e31c43ea);
             
     
-            var circle_marker_54896726f0e0f6b8779fe0872ba33f51 = L.circleMarker(
+            var circle_marker_6b4c290449080409d661d1f1d93b112f = L.circleMarker(
                 [-20.44185277777778, -43.82895833333333],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_b56bee4e20be71dfd9fa435672f0b848 = L.popup({
+        var popup_a984b0183f21ecac3bb8926ebb252377 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_d6b47cfe5c7a7cfb08138b017c1f56f2 = $(`<div id="html_d6b47cfe5c7a7cfb08138b017c1f56f2" style="width: 100.0%; height: 100.0%;">Ouro Preto Estação Motas Índice: 10.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_b56bee4e20be71dfd9fa435672f0b848.setContent(html_d6b47cfe5c7a7cfb08138b017c1f56f2);
+                var html_f130e5f4e2961d060b87f0880fff24c1 = $(`<div id="html_f130e5f4e2961d060b87f0880fff24c1" style="width: 100.0%; height: 100.0%;">Ouro Preto Estação Motas Índice: 10.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_a984b0183f21ecac3bb8926ebb252377.setContent(html_f130e5f4e2961d060b87f0880fff24c1);
             
         
 
-        circle_marker_54896726f0e0f6b8779fe0872ba33f51.bindPopup(popup_b56bee4e20be71dfd9fa435672f0b848)
+        circle_marker_6b4c290449080409d661d1f1d93b112f.bindPopup(popup_a984b0183f21ecac3bb8926ebb252377)
         ;
 
         
     
     
-            circle_marker_54896726f0e0f6b8779fe0872ba33f51.bindTooltip(
+            circle_marker_6b4c290449080409d661d1f1d93b112f.bindTooltip(
                 `<div>
                      Estação Motas
                  </div>`,
@@ -1986,14 +2027,14 @@
             );
         
     
-            var marker_7a57a7455a7b74a92952ead19f4a759a = L.marker(
+            var marker_ee0131454f641f9467599bbd0b11c819 = L.marker(
                 [-17.215683333333335, -46.88665833333334],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_2d908f837fc12ebebb037ba4f6c8b8fd = L.divIcon({
+            var div_icon_4e2b634f411f4f0a2bf7c1c7bc9833ff = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e19.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -2002,7 +2043,7 @@
         
     
                 {
-                    const element = marker_7a57a7455a7b74a92952ead19f4a759a.getElement();
+                    const element = marker_ee0131454f641f9467599bbd0b11c819.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2010,33 +2051,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_7a57a7455a7b74a92952ead19f4a759a.setIcon(div_icon_2d908f837fc12ebebb037ba4f6c8b8fd);
+                marker_ee0131454f641f9467599bbd0b11c819.setIcon(div_icon_4e2b634f411f4f0a2bf7c1c7bc9833ff);
             
     
-            var circle_marker_1d11bdb04200366aa5d697e27f1a05a5 = L.circleMarker(
+            var circle_marker_370683243eec12e375c1bd30ed948f03 = L.circleMarker(
                 [-17.215683333333335, -46.88665833333334],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_62831547d6a0c3cf63b397306c44d132 = L.popup({
+        var popup_e41194899a7510757c146d45dd53714c = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_3cdef59ac32a9f9deea5451e88baa9ce = $(`<div id="html_3cdef59ac32a9f9deea5451e88baa9ce" style="width: 100.0%; height: 100.0%;">Paracatu Estação Clube do União Índice: 19.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_62831547d6a0c3cf63b397306c44d132.setContent(html_3cdef59ac32a9f9deea5451e88baa9ce);
+                var html_b34b9fc6205999b2c6cdeeff13cdb46f = $(`<div id="html_b34b9fc6205999b2c6cdeeff13cdb46f" style="width: 100.0%; height: 100.0%;">Paracatu Estação Clube do União Índice: 19.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_e41194899a7510757c146d45dd53714c.setContent(html_b34b9fc6205999b2c6cdeeff13cdb46f);
             
         
 
-        circle_marker_1d11bdb04200366aa5d697e27f1a05a5.bindPopup(popup_62831547d6a0c3cf63b397306c44d132)
+        circle_marker_370683243eec12e375c1bd30ed948f03.bindPopup(popup_e41194899a7510757c146d45dd53714c)
         ;
 
         
     
     
-            circle_marker_1d11bdb04200366aa5d697e27f1a05a5.bindTooltip(
+            circle_marker_370683243eec12e375c1bd30ed948f03.bindTooltip(
                 `<div>
                      Estação Clube do União
                  </div>`,
@@ -2046,14 +2087,14 @@
             );
         
     
-            var marker_30e7853b01fac24cd421832d601c5b4a = L.marker(
+            var marker_bf7a2930f569719162e5010b300f47c2 = L.marker(
                 [-17.205497222222224, -46.87427777777778],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_3a6e42292fb00f706eeadbe0f711fd19 = L.divIcon({
+            var div_icon_948439e0ea39a02a908f67bfd26014cf = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e17.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -2062,7 +2103,7 @@
         
     
                 {
-                    const element = marker_30e7853b01fac24cd421832d601c5b4a.getElement();
+                    const element = marker_bf7a2930f569719162e5010b300f47c2.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2070,33 +2111,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_30e7853b01fac24cd421832d601c5b4a.setIcon(div_icon_3a6e42292fb00f706eeadbe0f711fd19);
+                marker_bf7a2930f569719162e5010b300f47c2.setIcon(div_icon_948439e0ea39a02a908f67bfd26014cf);
             
     
-            var circle_marker_2838cfbb361fa45ab1401c40223f38a9 = L.circleMarker(
+            var circle_marker_c5a421cdcb69f62d59468a3d54caffbb = L.circleMarker(
                 [-17.205497222222224, -46.87427777777778],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_7b088ed6d93c842fcc3b0899fa53122e = L.popup({
+        var popup_86c1eba98aa7793bb4924991e7a4e7cb = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_537154a55c75ecd131c28061cff69f18 = $(`<div id="html_537154a55c75ecd131c28061cff69f18" style="width: 100.0%; height: 100.0%;">Paracatu Estação Copasa Índice: 17.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_7b088ed6d93c842fcc3b0899fa53122e.setContent(html_537154a55c75ecd131c28061cff69f18);
+                var html_4e0db2488368a336f6e44f6d95bb0a16 = $(`<div id="html_4e0db2488368a336f6e44f6d95bb0a16" style="width: 100.0%; height: 100.0%;">Paracatu Estação Copasa Índice: 17.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_86c1eba98aa7793bb4924991e7a4e7cb.setContent(html_4e0db2488368a336f6e44f6d95bb0a16);
             
         
 
-        circle_marker_2838cfbb361fa45ab1401c40223f38a9.bindPopup(popup_7b088ed6d93c842fcc3b0899fa53122e)
+        circle_marker_c5a421cdcb69f62d59468a3d54caffbb.bindPopup(popup_86c1eba98aa7793bb4924991e7a4e7cb)
         ;
 
         
     
     
-            circle_marker_2838cfbb361fa45ab1401c40223f38a9.bindTooltip(
+            circle_marker_c5a421cdcb69f62d59468a3d54caffbb.bindTooltip(
                 `<div>
                      Estação Copasa
                  </div>`,
@@ -2106,14 +2147,14 @@
             );
         
     
-            var marker_82805ae9db6624c31f5b9dc1079688ad = L.marker(
+            var marker_6da2a7ec9dd4ae5fc1be1d6f86ab7c95 = L.marker(
                 [-17.150408333333335, -46.83291666666667],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_58d9fbb259b8a707f6ced35e0c5f4220 = L.divIcon({
+            var div_icon_d6053e2d7da51933e9e1119ef52d67c3 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003enan\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -2122,7 +2163,7 @@
         
     
                 {
-                    const element = marker_82805ae9db6624c31f5b9dc1079688ad.getElement();
+                    const element = marker_6da2a7ec9dd4ae5fc1be1d6f86ab7c95.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2130,33 +2171,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_82805ae9db6624c31f5b9dc1079688ad.setIcon(div_icon_58d9fbb259b8a707f6ced35e0c5f4220);
+                marker_6da2a7ec9dd4ae5fc1be1d6f86ab7c95.setIcon(div_icon_d6053e2d7da51933e9e1119ef52d67c3);
             
     
-            var circle_marker_95dc43a6e89edb60b0c7104f5d5619e9 = L.circleMarker(
+            var circle_marker_079826cfc01057d5b8f8444e7e00ce65 = L.circleMarker(
                 [-17.150408333333335, -46.83291666666667],
                 {"bubblingMouseEvents": true, "color": "dimgrey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_2ff46b99df86d2aad6eb7392c73db0e7 = L.popup({
+        var popup_7ff44ec8515ee1e0339defd568b728dd = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_e1987f709c6c0494f2cea542222540cd = $(`<div id="html_e1987f709c6c0494f2cea542222540cd" style="width: 100.0%; height: 100.0%;">Paracatu Estação Lagoa Trindade Rodrigues Índice: nan : nan</div>`)[0];
-                popup_2ff46b99df86d2aad6eb7392c73db0e7.setContent(html_e1987f709c6c0494f2cea542222540cd);
+                var html_e235d7cc2af91d1b5bfd25aa2b37d3ef = $(`<div id="html_e235d7cc2af91d1b5bfd25aa2b37d3ef" style="width: 100.0%; height: 100.0%;">Paracatu Estação Lagoa Trindade Rodrigues Índice: nan : nan</div>`)[0];
+                popup_7ff44ec8515ee1e0339defd568b728dd.setContent(html_e235d7cc2af91d1b5bfd25aa2b37d3ef);
             
         
 
-        circle_marker_95dc43a6e89edb60b0c7104f5d5619e9.bindPopup(popup_2ff46b99df86d2aad6eb7392c73db0e7)
+        circle_marker_079826cfc01057d5b8f8444e7e00ce65.bindPopup(popup_7ff44ec8515ee1e0339defd568b728dd)
         ;
 
         
     
     
-            circle_marker_95dc43a6e89edb60b0c7104f5d5619e9.bindTooltip(
+            circle_marker_079826cfc01057d5b8f8444e7e00ce65.bindTooltip(
                 `<div>
                      Estação Lagoa Trindade Rodrigues
                  </div>`,
@@ -2166,14 +2207,14 @@
             );
         
     
-            var marker_cdb87d93d02b646256d481434c7818ff = L.marker(
+            var marker_9e4f9f81ef201d31e4934cc58f33ba54 = L.marker(
                 [-17.19831111111111, -46.858938888888886],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_b5c6167fdc007f1f906bdaac761ea02a = L.divIcon({
+            var div_icon_f4b601c12b92497a1628b7b6723d2d6c = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e20.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -2182,7 +2223,7 @@
         
     
                 {
-                    const element = marker_cdb87d93d02b646256d481434c7818ff.getElement();
+                    const element = marker_9e4f9f81ef201d31e4934cc58f33ba54.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2190,33 +2231,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_cdb87d93d02b646256d481434c7818ff.setIcon(div_icon_b5c6167fdc007f1f906bdaac761ea02a);
+                marker_9e4f9f81ef201d31e4934cc58f33ba54.setIcon(div_icon_f4b601c12b92497a1628b7b6723d2d6c);
             
     
-            var circle_marker_798031ed7dae5464a3697f86e394f7ef = L.circleMarker(
+            var circle_marker_d349f625d825891406d2f5c7b3e58347 = L.circleMarker(
                 [-17.19831111111111, -46.858938888888886],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_b9d610cfd29e3053fa09ec2867d126e5 = L.popup({
+        var popup_e759f7243170dd6715960788f7bdd57a = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_33b26fca834c9e968018402a30444f1f = $(`<div id="html_33b26fca834c9e968018402a30444f1f" style="width: 100.0%; height: 100.0%;">Paracatu Estação São Domingos Índice: 20.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_b9d610cfd29e3053fa09ec2867d126e5.setContent(html_33b26fca834c9e968018402a30444f1f);
+                var html_fe6e706dd902d1efd2efeea2f2b398a9 = $(`<div id="html_fe6e706dd902d1efd2efeea2f2b398a9" style="width: 100.0%; height: 100.0%;">Paracatu Estação São Domingos Índice: 20.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_e759f7243170dd6715960788f7bdd57a.setContent(html_fe6e706dd902d1efd2efeea2f2b398a9);
             
         
 
-        circle_marker_798031ed7dae5464a3697f86e394f7ef.bindPopup(popup_b9d610cfd29e3053fa09ec2867d126e5)
+        circle_marker_d349f625d825891406d2f5c7b3e58347.bindPopup(popup_e759f7243170dd6715960788f7bdd57a)
         ;
 
         
     
     
-            circle_marker_798031ed7dae5464a3697f86e394f7ef.bindTooltip(
+            circle_marker_d349f625d825891406d2f5c7b3e58347.bindTooltip(
                 `<div>
                      Estação São Domingos
                  </div>`,
@@ -2226,14 +2267,14 @@
             );
         
     
-            var marker_c23761b2d8d21466c805b15cbc082fcc = L.marker(
+            var marker_b02c20a8a82eeabd2802f7bca210c04a = L.marker(
                 [-17.224541666666667, -46.87520277777778],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_dee7cfb43133a352707f0170aa8505db = L.divIcon({
+            var div_icon_548c5aae5ff2f1bfb132b59761f7761c = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e32.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -2242,7 +2283,7 @@
         
     
                 {
-                    const element = marker_c23761b2d8d21466c805b15cbc082fcc.getElement();
+                    const element = marker_b02c20a8a82eeabd2802f7bca210c04a.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2250,33 +2291,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_c23761b2d8d21466c805b15cbc082fcc.setIcon(div_icon_dee7cfb43133a352707f0170aa8505db);
+                marker_b02c20a8a82eeabd2802f7bca210c04a.setIcon(div_icon_548c5aae5ff2f1bfb132b59761f7761c);
             
     
-            var circle_marker_c081709b4a7ea52b6efd551bcc631191 = L.circleMarker(
+            var circle_marker_8fdb1858c35a3f0aae9a1ce8dfaa274e = L.circleMarker(
                 [-17.224541666666667, -46.87520277777778],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_4c80cdae2071d574756c0e6775795d95 = L.popup({
+        var popup_c9ba5fe75d3a1d811d88bb7019b2126f = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_ec32994678ed50adfe03495846a35c63 = $(`<div id="html_ec32994678ed50adfe03495846a35c63" style="width: 100.0%; height: 100.0%;">Paracatu Estação Sérgio Ulhoa Índice: 32.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_4c80cdae2071d574756c0e6775795d95.setContent(html_ec32994678ed50adfe03495846a35c63);
+                var html_4376b853b46a80caea68b90fc88b2c20 = $(`<div id="html_4376b853b46a80caea68b90fc88b2c20" style="width: 100.0%; height: 100.0%;">Paracatu Estação Sérgio Ulhoa Índice: 32.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_c9ba5fe75d3a1d811d88bb7019b2126f.setContent(html_4376b853b46a80caea68b90fc88b2c20);
             
         
 
-        circle_marker_c081709b4a7ea52b6efd551bcc631191.bindPopup(popup_4c80cdae2071d574756c0e6775795d95)
+        circle_marker_8fdb1858c35a3f0aae9a1ce8dfaa274e.bindPopup(popup_c9ba5fe75d3a1d811d88bb7019b2126f)
         ;
 
         
     
     
-            circle_marker_c081709b4a7ea52b6efd551bcc631191.bindTooltip(
+            circle_marker_8fdb1858c35a3f0aae9a1ce8dfaa274e.bindTooltip(
                 `<div>
                      Estação Sérgio Ulhoa
                  </div>`,
@@ -2286,14 +2327,14 @@
             );
         
     
-            var marker_c7cd41d917b60929446ac160515085b3 = L.marker(
+            var marker_7b90007a2c3063d4799cda577afff335 = L.marker(
                 [-17.330594444444444, -44.926852777777775],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_b09452d59ce602cad85b3cbdb0c53ff8 = L.divIcon({
+            var div_icon_82c7065755ce9d608508f35c143ff25f = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e34.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -2302,7 +2343,7 @@
         
     
                 {
-                    const element = marker_c7cd41d917b60929446ac160515085b3.getElement();
+                    const element = marker_7b90007a2c3063d4799cda577afff335.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2310,33 +2351,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_c7cd41d917b60929446ac160515085b3.setIcon(div_icon_b09452d59ce602cad85b3cbdb0c53ff8);
+                marker_7b90007a2c3063d4799cda577afff335.setIcon(div_icon_82c7065755ce9d608508f35c143ff25f);
             
     
-            var circle_marker_51032397b5c741420c3c089e09afd425 = L.circleMarker(
+            var circle_marker_7be22d358d3605dca7a6ed171f681f24 = L.circleMarker(
                 [-17.330594444444444, -44.926852777777775],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_bd1260450c2db3d958875d168d41f802 = L.popup({
+        var popup_6a0ef150306e29dba3f030535a7a46f4 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_e4b89d78bba1af1ef3fd2ddc6d3984d1 = $(`<div id="html_e4b89d78bba1af1ef3fd2ddc6d3984d1" style="width: 100.0%; height: 100.0%;">Pirapora Estação FUNAN Índice: 34.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_bd1260450c2db3d958875d168d41f802.setContent(html_e4b89d78bba1af1ef3fd2ddc6d3984d1);
+                var html_25c27caffdfe40afaad8bb5c118b97f4 = $(`<div id="html_25c27caffdfe40afaad8bb5c118b97f4" style="width: 100.0%; height: 100.0%;">Pirapora Estação FUNAN Índice: 34.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_6a0ef150306e29dba3f030535a7a46f4.setContent(html_25c27caffdfe40afaad8bb5c118b97f4);
             
         
 
-        circle_marker_51032397b5c741420c3c089e09afd425.bindPopup(popup_bd1260450c2db3d958875d168d41f802)
+        circle_marker_7be22d358d3605dca7a6ed171f681f24.bindPopup(popup_6a0ef150306e29dba3f030535a7a46f4)
         ;
 
         
     
     
-            circle_marker_51032397b5c741420c3c089e09afd425.bindTooltip(
+            circle_marker_7be22d358d3605dca7a6ed171f681f24.bindTooltip(
                 `<div>
                      Estação FUNAN
                  </div>`,
@@ -2346,14 +2387,14 @@
             );
         
     
-            var marker_e9ef0d9e783ae511b26a3dc87d4fe5f9 = L.marker(
+            var marker_3da833aa0dbc8f38e34f17d2a3998c78 = L.marker(
                 [-17.35302777777778, -44.94961111111111],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_2598f77ba4153d6bf6db3a7af34a5dfc = L.divIcon({
+            var div_icon_e1ffe544229f1130e24160525edb0886 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e23.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -2362,7 +2403,7 @@
         
     
                 {
-                    const element = marker_e9ef0d9e783ae511b26a3dc87d4fe5f9.getElement();
+                    const element = marker_3da833aa0dbc8f38e34f17d2a3998c78.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2370,33 +2411,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_e9ef0d9e783ae511b26a3dc87d4fe5f9.setIcon(div_icon_2598f77ba4153d6bf6db3a7af34a5dfc);
+                marker_3da833aa0dbc8f38e34f17d2a3998c78.setIcon(div_icon_e1ffe544229f1130e24160525edb0886);
             
     
-            var circle_marker_af58712c4b0f082f57cbde7f05aa7c23 = L.circleMarker(
+            var circle_marker_75e8fc72407da949b82f9979b95a5820 = L.circleMarker(
                 [-17.35302777777778, -44.94961111111111],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_09f25c9fa581dc5b2b9f1c2f1bca65e8 = L.popup({
+        var popup_a89226cc57d802c25c2544c7739500ce = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_947b85752a0fa998901b28adc8fc1b08 = $(`<div id="html_947b85752a0fa998901b28adc8fc1b08" style="width: 100.0%; height: 100.0%;">Pirapora Estação SAAE Índice: 23.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_09f25c9fa581dc5b2b9f1c2f1bca65e8.setContent(html_947b85752a0fa998901b28adc8fc1b08);
+                var html_94dae6932855f5e236ecad82f19a17e2 = $(`<div id="html_94dae6932855f5e236ecad82f19a17e2" style="width: 100.0%; height: 100.0%;">Pirapora Estação SAAE Índice: 23.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_a89226cc57d802c25c2544c7739500ce.setContent(html_94dae6932855f5e236ecad82f19a17e2);
             
         
 
-        circle_marker_af58712c4b0f082f57cbde7f05aa7c23.bindPopup(popup_09f25c9fa581dc5b2b9f1c2f1bca65e8)
+        circle_marker_75e8fc72407da949b82f9979b95a5820.bindPopup(popup_a89226cc57d802c25c2544c7739500ce)
         ;
 
         
     
     
-            circle_marker_af58712c4b0f082f57cbde7f05aa7c23.bindTooltip(
+            circle_marker_75e8fc72407da949b82f9979b95a5820.bindTooltip(
                 `<div>
                      Estação SAAE
                  </div>`,
@@ -2406,14 +2447,14 @@
             );
         
     
-            var marker_43a57a7d4a8d3e1ebc777e08c2cb7db9 = L.marker(
+            var marker_20c8ca8257b2b4821a52ab833bf467ea = L.marker(
                 [-19.69700277777778, -43.93814722222222],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_bef4137a9c278e8d6922cfb490e33d94 = L.divIcon({
+            var div_icon_750d3f60f820fcb78a9f0029394c4683 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e20.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -2422,7 +2463,7 @@
         
     
                 {
-                    const element = marker_43a57a7d4a8d3e1ebc777e08c2cb7db9.getElement();
+                    const element = marker_20c8ca8257b2b4821a52ab833bf467ea.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2430,33 +2471,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_43a57a7d4a8d3e1ebc777e08c2cb7db9.setIcon(div_icon_bef4137a9c278e8d6922cfb490e33d94);
+                marker_20c8ca8257b2b4821a52ab833bf467ea.setIcon(div_icon_750d3f60f820fcb78a9f0029394c4683);
             
     
-            var circle_marker_b1ef913e873a2eab798ce16a64178f97 = L.circleMarker(
+            var circle_marker_b3cfc14588514394673ae71dbfed271e = L.circleMarker(
                 [-19.69700277777778, -43.93814722222222],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_20c597d8045a6c52ab1c62f0351c4b1a = L.popup({
+        var popup_a9879fdf2a32fd1b623c566a3b7b47c0 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_d8e4073ef5926f0cb189700acf5daa3c = $(`<div id="html_d8e4073ef5926f0cb189700acf5daa3c" style="width: 100.0%; height: 100.0%;">SJDL Estação Célvia Índice: 20.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_20c597d8045a6c52ab1c62f0351c4b1a.setContent(html_d8e4073ef5926f0cb189700acf5daa3c);
+                var html_d3547b4b8a99518cd6f93576c1b4bbc0 = $(`<div id="html_d3547b4b8a99518cd6f93576c1b4bbc0" style="width: 100.0%; height: 100.0%;">SJDL Estação Célvia Índice: 20.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_a9879fdf2a32fd1b623c566a3b7b47c0.setContent(html_d3547b4b8a99518cd6f93576c1b4bbc0);
             
         
 
-        circle_marker_b1ef913e873a2eab798ce16a64178f97.bindPopup(popup_20c597d8045a6c52ab1c62f0351c4b1a)
+        circle_marker_b3cfc14588514394673ae71dbfed271e.bindPopup(popup_a9879fdf2a32fd1b623c566a3b7b47c0)
         ;
 
         
     
     
-            circle_marker_b1ef913e873a2eab798ce16a64178f97.bindTooltip(
+            circle_marker_b3cfc14588514394673ae71dbfed271e.bindTooltip(
                 `<div>
                      Estação Célvia
                  </div>`,
@@ -2466,14 +2507,14 @@
             );
         
     
-            var marker_75460789415c52296d481d96e4d4aeca = L.marker(
+            var marker_167d66352de9d9f8607a09f7cfbdc50a = L.marker(
                 [-19.700169444444445, -43.96019722222222],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_ca3c2c85715479c13640db5a5829ddd5 = L.divIcon({
+            var div_icon_6c3883d0e917b3bcf15c1c6d6c4fa2ad = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e39.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -2482,7 +2523,7 @@
         
     
                 {
-                    const element = marker_75460789415c52296d481d96e4d4aeca.getElement();
+                    const element = marker_167d66352de9d9f8607a09f7cfbdc50a.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2490,33 +2531,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_75460789415c52296d481d96e4d4aeca.setIcon(div_icon_ca3c2c85715479c13640db5a5829ddd5);
+                marker_167d66352de9d9f8607a09f7cfbdc50a.setIcon(div_icon_6c3883d0e917b3bcf15c1c6d6c4fa2ad);
             
     
-            var circle_marker_a4021ab14580d5af8fd8ac89a00ff418 = L.circleMarker(
+            var circle_marker_f7ea6ca0208cd45f97f3460726551777 = L.circleMarker(
                 [-19.700169444444445, -43.96019722222222],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_7410d82d5fd2705727a2cd8f5e7780e2 = L.popup({
+        var popup_dfb3599201af063f2e5049dcfa041621 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_29ea8f6898516eadbbe6f9a34b57b6a6 = $(`<div id="html_29ea8f6898516eadbbe6f9a34b57b6a6" style="width: 100.0%; height: 100.0%;">SJDL Estação Centro Índice: 39.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_7410d82d5fd2705727a2cd8f5e7780e2.setContent(html_29ea8f6898516eadbbe6f9a34b57b6a6);
+                var html_c4ac2c8b9623e2a58f5ae16789c5de41 = $(`<div id="html_c4ac2c8b9623e2a58f5ae16789c5de41" style="width: 100.0%; height: 100.0%;">SJDL Estação Centro Índice: 39.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_dfb3599201af063f2e5049dcfa041621.setContent(html_c4ac2c8b9623e2a58f5ae16789c5de41);
             
         
 
-        circle_marker_a4021ab14580d5af8fd8ac89a00ff418.bindPopup(popup_7410d82d5fd2705727a2cd8f5e7780e2)
+        circle_marker_f7ea6ca0208cd45f97f3460726551777.bindPopup(popup_dfb3599201af063f2e5049dcfa041621)
         ;
 
         
     
     
-            circle_marker_a4021ab14580d5af8fd8ac89a00ff418.bindTooltip(
+            circle_marker_f7ea6ca0208cd45f97f3460726551777.bindTooltip(
                 `<div>
                      Estação Centro
                  </div>`,
@@ -2526,14 +2567,14 @@
             );
         
     
-            var marker_f659162aa6d050460f6f52cadfd97db5 = L.marker(
+            var marker_f57cd82e11f31b49c9e7fcb8e51cbed8 = L.marker(
                 [-19.713180555555557, -43.96409166666667],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_19308c11de5d62ae6d7521487c19a9d0 = L.divIcon({
+            var div_icon_46ef8d0cf8be2a60dfe7b2b49baf7bf1 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e30.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -2542,7 +2583,7 @@
         
     
                 {
-                    const element = marker_f659162aa6d050460f6f52cadfd97db5.getElement();
+                    const element = marker_f57cd82e11f31b49c9e7fcb8e51cbed8.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2550,33 +2591,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_f659162aa6d050460f6f52cadfd97db5.setIcon(div_icon_19308c11de5d62ae6d7521487c19a9d0);
+                marker_f57cd82e11f31b49c9e7fcb8e51cbed8.setIcon(div_icon_46ef8d0cf8be2a60dfe7b2b49baf7bf1);
             
     
-            var circle_marker_d34a256d70cc7ae6fbeb317843c1b2a8 = L.circleMarker(
+            var circle_marker_90246a02dca01a1f5b5db01142879bb5 = L.circleMarker(
                 [-19.713180555555557, -43.96409166666667],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_de0e2de6eed3ce02dcf963a1b9d626e6 = L.popup({
+        var popup_428f48e7c3ef3419baa0a9a3e6c39862 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_85ad62f84bdf38da8bc423cdc8f7c159 = $(`<div id="html_85ad62f84bdf38da8bc423cdc8f7c159" style="width: 100.0%; height: 100.0%;">SJDL Estação Filhinha Gama Índice: 30.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_de0e2de6eed3ce02dcf963a1b9d626e6.setContent(html_85ad62f84bdf38da8bc423cdc8f7c159);
+                var html_a88fd4beaef8677ef6ab43e1ff634d39 = $(`<div id="html_a88fd4beaef8677ef6ab43e1ff634d39" style="width: 100.0%; height: 100.0%;">SJDL Estação Filhinha Gama Índice: 30.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_428f48e7c3ef3419baa0a9a3e6c39862.setContent(html_a88fd4beaef8677ef6ab43e1ff634d39);
             
         
 
-        circle_marker_d34a256d70cc7ae6fbeb317843c1b2a8.bindPopup(popup_de0e2de6eed3ce02dcf963a1b9d626e6)
+        circle_marker_90246a02dca01a1f5b5db01142879bb5.bindPopup(popup_428f48e7c3ef3419baa0a9a3e6c39862)
         ;
 
         
     
     
-            circle_marker_d34a256d70cc7ae6fbeb317843c1b2a8.bindTooltip(
+            circle_marker_90246a02dca01a1f5b5db01142879bb5.bindTooltip(
                 `<div>
                      Estação Filhinha Gama
                  </div>`,
@@ -2586,14 +2627,14 @@
             );
         
     
-            var marker_747b0a9cbe97316a12fc95457b7af2d9 = L.marker(
+            var marker_993c113307c3ea343474fb112807ec73 = L.marker(
                 [-19.7125, -43.96886388888889],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_83914d29420bcaa7dd53dd503a63345b = L.divIcon({
+            var div_icon_62508a1ccc07be6dd1c6f929d623db3a = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e23.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -2602,7 +2643,7 @@
         
     
                 {
-                    const element = marker_747b0a9cbe97316a12fc95457b7af2d9.getElement();
+                    const element = marker_993c113307c3ea343474fb112807ec73.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2610,33 +2651,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_747b0a9cbe97316a12fc95457b7af2d9.setIcon(div_icon_83914d29420bcaa7dd53dd503a63345b);
+                marker_993c113307c3ea343474fb112807ec73.setIcon(div_icon_62508a1ccc07be6dd1c6f929d623db3a);
             
     
-            var circle_marker_ca317a769c7d6ade85f98af24fa1964f = L.circleMarker(
+            var circle_marker_79331947f00e01b077cbe9c5dcbd75bc = L.circleMarker(
                 [-19.7125, -43.96886388888889],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_7fd9e52c75051d1f812014f867cfd92c = L.popup({
+        var popup_fe547276064ae1788b55f75178b96b93 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_c2ef6d8af4514fe78e4d79b914cb7f23 = $(`<div id="html_c2ef6d8af4514fe78e4d79b914cb7f23" style="width: 100.0%; height: 100.0%;">SJDL Estação Jardim Encantado Índice: 23.0 : Partículas Inaláveis (<10µm)</div>`)[0];
-                popup_7fd9e52c75051d1f812014f867cfd92c.setContent(html_c2ef6d8af4514fe78e4d79b914cb7f23);
+                var html_8545112382c2576166ac178eb3a5b3e4 = $(`<div id="html_8545112382c2576166ac178eb3a5b3e4" style="width: 100.0%; height: 100.0%;">SJDL Estação Jardim Encantado Índice: 23.0 : Partículas Inaláveis (<10µm)</div>`)[0];
+                popup_fe547276064ae1788b55f75178b96b93.setContent(html_8545112382c2576166ac178eb3a5b3e4);
             
         
 
-        circle_marker_ca317a769c7d6ade85f98af24fa1964f.bindPopup(popup_7fd9e52c75051d1f812014f867cfd92c)
+        circle_marker_79331947f00e01b077cbe9c5dcbd75bc.bindPopup(popup_fe547276064ae1788b55f75178b96b93)
         ;
 
         
     
     
-            circle_marker_ca317a769c7d6ade85f98af24fa1964f.bindTooltip(
+            circle_marker_79331947f00e01b077cbe9c5dcbd75bc.bindTooltip(
                 `<div>
                      Estação Jardim Encantado
                  </div>`,
@@ -2646,14 +2687,14 @@
             );
         
     
-            var marker_8d472683141e94fbc9c7167f16d5f6f4 = L.marker(
+            var marker_830d2800de96034398f809f701988644 = L.marker(
                 [-19.546388888888888, -42.65638888888889],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_654ea5a0a3d9e1cd0a02f5177aaf3f7e = L.divIcon({
+            var div_icon_34645842301abd6c3babddba91e2dbe7 = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e39.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -2662,7 +2703,7 @@
         
     
                 {
-                    const element = marker_8d472683141e94fbc9c7167f16d5f6f4.getElement();
+                    const element = marker_830d2800de96034398f809f701988644.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2670,33 +2711,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_8d472683141e94fbc9c7167f16d5f6f4.setIcon(div_icon_654ea5a0a3d9e1cd0a02f5177aaf3f7e);
+                marker_830d2800de96034398f809f701988644.setIcon(div_icon_34645842301abd6c3babddba91e2dbe7);
             
     
-            var circle_marker_7d7307452f00430bd1296a1d79716058 = L.circleMarker(
+            var circle_marker_46f9ad20c5e1ea618277b287a3aaa4dc = L.circleMarker(
                 [-19.546388888888888, -42.65638888888889],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_787caa326e9cb542c27c1e3e0bedf325 = L.popup({
+        var popup_5e803277849a13aa37acbb74eb05b58c = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_bf1747abe76e193d3cdba871429e7ea9 = $(`<div id="html_bf1747abe76e193d3cdba871429e7ea9" style="width: 100.0%; height: 100.0%;">Timóteo Estação Cecília Meireles Índice: 39.0 : Ozônio</div>`)[0];
-                popup_787caa326e9cb542c27c1e3e0bedf325.setContent(html_bf1747abe76e193d3cdba871429e7ea9);
+                var html_64604af0eefd82766e7c26bba8afb5d3 = $(`<div id="html_64604af0eefd82766e7c26bba8afb5d3" style="width: 100.0%; height: 100.0%;">Timóteo Estação Cecília Meireles Índice: 39.0 : Ozônio</div>`)[0];
+                popup_5e803277849a13aa37acbb74eb05b58c.setContent(html_64604af0eefd82766e7c26bba8afb5d3);
             
         
 
-        circle_marker_7d7307452f00430bd1296a1d79716058.bindPopup(popup_787caa326e9cb542c27c1e3e0bedf325)
+        circle_marker_46f9ad20c5e1ea618277b287a3aaa4dc.bindPopup(popup_5e803277849a13aa37acbb74eb05b58c)
         ;
 
         
     
     
-            circle_marker_7d7307452f00430bd1296a1d79716058.bindTooltip(
+            circle_marker_46f9ad20c5e1ea618277b287a3aaa4dc.bindTooltip(
                 `<div>
                      Estação Cecília Meireles
                  </div>`,
@@ -2706,14 +2747,14 @@
             );
         
     
-            var marker_7218bc44f28b1c025b759d332ae4d1e0 = L.marker(
+            var marker_ff472375f545ea60e59c7641d4a12722 = L.marker(
                 [-19.550102777777777, -42.64412222222222],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_7e8e66a1366741e79649ad0c705676c6 = L.divIcon({
+            var div_icon_334ba2d1cf818888f257c4243971ff5e = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e38.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -2722,7 +2763,7 @@
         
     
                 {
-                    const element = marker_7218bc44f28b1c025b759d332ae4d1e0.getElement();
+                    const element = marker_ff472375f545ea60e59c7641d4a12722.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2730,33 +2771,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_7218bc44f28b1c025b759d332ae4d1e0.setIcon(div_icon_7e8e66a1366741e79649ad0c705676c6);
+                marker_ff472375f545ea60e59c7641d4a12722.setIcon(div_icon_334ba2d1cf818888f257c4243971ff5e);
             
     
-            var circle_marker_dfa7de724941d5d4228c8b89815d6eaf = L.circleMarker(
+            var circle_marker_47b65aa46ce5982a577bc5f9d6900068 = L.circleMarker(
                 [-19.550102777777777, -42.64412222222222],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_6a7e705b01b719936bd888c5ed819cb7 = L.popup({
+        var popup_356a933076d81f8e59add1788400d241 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_a9edd50946b98275b579f6dfae7c650e = $(`<div id="html_a9edd50946b98275b579f6dfae7c650e" style="width: 100.0%; height: 100.0%;">Timóteo Estação Hospital Vital Brasil Índice: 38.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_6a7e705b01b719936bd888c5ed819cb7.setContent(html_a9edd50946b98275b579f6dfae7c650e);
+                var html_0fb762d931fd99da4d2893ef48169883 = $(`<div id="html_0fb762d931fd99da4d2893ef48169883" style="width: 100.0%; height: 100.0%;">Timóteo Estação Hospital Vital Brasil Índice: 38.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_356a933076d81f8e59add1788400d241.setContent(html_0fb762d931fd99da4d2893ef48169883);
             
         
 
-        circle_marker_dfa7de724941d5d4228c8b89815d6eaf.bindPopup(popup_6a7e705b01b719936bd888c5ed819cb7)
+        circle_marker_47b65aa46ce5982a577bc5f9d6900068.bindPopup(popup_356a933076d81f8e59add1788400d241)
         ;
 
         
     
     
-            circle_marker_dfa7de724941d5d4228c8b89815d6eaf.bindTooltip(
+            circle_marker_47b65aa46ce5982a577bc5f9d6900068.bindTooltip(
                 `<div>
                      Estação Hospital Vital Brasil
                  </div>`,
@@ -2766,14 +2807,14 @@
             );
         
     
-            var marker_c99f1e61c22bfacf72e20828d907a809 = L.marker(
+            var marker_73abcfec2ca28a7b644e563867c35532 = L.marker(
                 [-19.533438888888888, -42.666063888888885],
                 {
 }
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-            var div_icon_e6c1ad3a382b0074071e6fc0e9afd66a = L.divIcon({
+            var div_icon_f88931ed233f02717fb06734f628048a = L.divIcon({
   "html": "\n        \u003cdiv style=\n        \"font-size: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        color: black;\n        font-weight: bold;\n        \"\u003e40.0\n        \u003c/div\u003e\n        ",
   "iconSize": [40, 40],
   "iconAnchor": [20, 5],
@@ -2782,7 +2823,7 @@
         
     
                 {
-                    const element = marker_c99f1e61c22bfacf72e20828d907a809.getElement();
+                    const element = marker_73abcfec2ca28a7b644e563867c35532.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -2790,33 +2831,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_c99f1e61c22bfacf72e20828d907a809.setIcon(div_icon_e6c1ad3a382b0074071e6fc0e9afd66a);
+                marker_73abcfec2ca28a7b644e563867c35532.setIcon(div_icon_f88931ed233f02717fb06734f628048a);
             
     
-            var circle_marker_83fe0934b923cca7f4919e4b0462441a = L.circleMarker(
+            var circle_marker_2d8925438da26834c3400195f3778bd0 = L.circleMarker(
                 [-19.533438888888888, -42.666063888888885],
                 {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limegreen", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
-            ).addTo(map_7d7349f634fde11db88688d73e7b065c);
+            ).addTo(map_fd224e77eaf9477234d119ff4dfa7332);
         
     
-        var popup_bbb6b2663caf155ce0e30d003ccda406 = L.popup({
+        var popup_3f37a79f8b837adcb905bf2b5a6a50d7 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_e8710ff78e5afb24864172d22074c8e3 = $(`<div id="html_e8710ff78e5afb24864172d22074c8e3" style="width: 100.0%; height: 100.0%;">Timóteo Estação Escola Sementinha Índice: 40.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
-                popup_bbb6b2663caf155ce0e30d003ccda406.setContent(html_e8710ff78e5afb24864172d22074c8e3);
+                var html_e726e351b96940419c82aceade0c8d32 = $(`<div id="html_e726e351b96940419c82aceade0c8d32" style="width: 100.0%; height: 100.0%;">Timóteo Estação Escola Sementinha Índice: 40.0 : Partículas Respiráveis (PM2,5)</div>`)[0];
+                popup_3f37a79f8b837adcb905bf2b5a6a50d7.setContent(html_e726e351b96940419c82aceade0c8d32);
             
         
 
-        circle_marker_83fe0934b923cca7f4919e4b0462441a.bindPopup(popup_bbb6b2663caf155ce0e30d003ccda406)
+        circle_marker_2d8925438da26834c3400195f3778bd0.bindPopup(popup_3f37a79f8b837adcb905bf2b5a6a50d7)
         ;
 
         
     
     
-            circle_marker_83fe0934b923cca7f4919e4b0462441a.bindTooltip(
+            circle_marker_2d8925438da26834c3400195f3778bd0.bindTooltip(
                 `<div>
                      Estação Escola Sementinha
                  </div>`,
